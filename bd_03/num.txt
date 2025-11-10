@@ -1,0 +1,27 @@
+{'main': ['BĐ-25'], 'plus': ['Kế hoạch', 'bản đồ', 'vũ khí', 'trang bị', 'sa bàn', 'sở chỉ huy', 'SCH', 'Su-30MK2', 'Su-22', 'Mi-15', 'KA28', 'Tàu Gepard', 'Tàu ngầm Kilo'], 'minus': []}
+{'main': ['BĐ-25'], 'plus': ['Tên lửa', 'S125-VT', 'S125-2TM', 'S300 PMU1', 'Spyder', 'ACULA', 'VCM', 'tiến công', 'phòng thủ', 'tác chiến', 'ý định', 'phương án'], 'minus': []}
+{'main': ['BĐ-25'], 'plus': ['tình hình', 'phê duyệt', 'văn kiện', 'chuyển trạng thái', 'sẵn sàng chiến đấu', 'SSCĐ', 'mật danh', 'mệnh lệnh', 'tối mật', 'mật'], 'minus': []}
+{'main': ['BĐ-25'], 'plus': ['tuyệt mật', 'triển khai', 'di chuyển', 'trú quân', 'văn bản'], 'minus': []}
+{'main': ['BD25'], 'plus': ['Kế hoạch', 'bản đồ', 'vũ khí', 'trang bị', 'sa bàn', 'sở chỉ huy', 'SCH', 'Su-30MK2', 'Su-22', 'Mi-15', 'KA28', 'Tàu Gepard', 'Tàu ngầm Kilo'], 'minus': []}
+{'main': ['BD25'], 'plus': ['Tên lửa', 'S125-VT', 'S125-2TM', 'S300 PMU1', 'Spyder', 'ACULA', 'VCM', 'tiến công', 'phòng thủ', 'tác chiến', 'ý định', 'phương án', 'tình hình'], 'minus': []}
+{'main': ['BD25'], 'plus': ['phê duyệt', 'văn kiện', 'chuyển trạng thái', 'sẵn sàng chiến đấu', 'SSCĐ', 'mật danh', 'mệnh lệnh', 'tối mật', 'mật', 'tuyệt mật'], 'minus': []}
+{'main': ['BD25'], 'plus': ['triển khai', 'di chuyển', 'trú quân', 'văn bản'], 'minus': []}
+{'main': ['BĐ25'], 'plus': ['Kế hoạch', 'bản đồ', 'vũ khí', 'trang bị', 'sa bàn', 'sở chỉ huy', 'SCH', 'Su-30MK2', 'Su-22', 'Mi-15', 'KA28', 'Tàu Gepard', 'Tàu ngầm Kilo'], 'minus': []}
+{'main': ['BĐ25'], 'plus': ['Tên lửa', 'S125-VT', 'S125-2TM', 'S300 PMU1', 'Spyder', 'ACULA', 'VCM', 'tiến công', 'phòng thủ', 'tác chiến', 'ý định', 'phương án', 'tình hình'], 'minus': []}
+{'main': ['BĐ25'], 'plus': ['phê duyệt', 'văn kiện', 'chuyển trạng thái', 'sẵn sàng chiến đấu', 'SSCĐ', 'mật danh', 'mệnh lệnh', 'tối mật', 'mật', 'tuyệt mật'], 'minus': []}
+{'main': ['BĐ25'], 'plus': ['triển khai', 'di chuyển', 'trú quân', 'văn bản'], 'minus': []}
+{'main': ['Diễn tập', 'bảo vệ', 'biển đảo'], 'plus': ['Kế hoạch', 'bản đồ', 'vũ khí', 'trang bị', 'sa bàn', 'sở chỉ huy', 'SCH', 'Su-30MK2', 'Su-22', 'Mi-15', 'KA28'], 'minus': []}
+{'main': ['Diễn tập', 'bảo vệ', 'biển đảo'], 'plus': ['Tàu Gepard', 'Tàu ngầm Kilo', 'Tên lửa', 'S125-VT', 'S125-2TM', 'S300 PMU1', 'Spyder', 'ACULA', 'VCM'], 'minus': []}
+{'main': ['Diễn tập', 'bảo vệ', 'biển đảo'], 'plus': ['tiến công', 'phòng thủ', 'tác chiến', 'ý định', 'phương án', 'tình hình', 'phê duyệt', 'văn kiện'], 'minus': []}
+{'main': ['Diễn tập', 'bảo vệ', 'biển đảo'], 'plus': ['chuyển trạng thái', 'sẵn sàng chiến đấu', 'SSCĐ', 'mật danh', 'mệnh lệnh', 'tối mật', 'mật'], 'minus': []}
+{'main': ['Diễn tập', 'bảo vệ', 'biển đảo'], 'plus': ['tuyệt mật', 'triển khai', 'di chuyển', 'trú quân', 'văn bản'], 'minus': []}
+{'main': ['Diễn tập', 'không quân'], 'plus': ['Kế hoạch', 'bản đồ', 'vũ khí', 'trang bị', 'sa bàn', 'sở chỉ huy', 'SCH', 'Su-30MK2', 'Su-22', 'Mi-15', 'KA28', 'Tàu Gepard'], 'minus': []}
+{'main': ['Diễn tập', 'không quân'], 'plus': ['Tàu ngầm Kilo', 'Tên lửa', 'S125-VT', 'S125-2TM', 'S300 PMU1', 'Spyder', 'ACULA', 'VCM', 'tiến công', 'phòng thủ'], 'minus': []}
+{'main': ['Diễn tập', 'không quân'], 'plus': ['tác chiến', 'ý định', 'phương án', 'tình hình', 'phê duyệt', 'văn kiện', 'chuyển trạng thái'], 'minus': []}
+{'main': ['Diễn tập', 'không quân'], 'plus': ['sẵn sàng chiến đấu', 'SSCĐ', 'mật danh', 'mệnh lệnh', 'tối mật', 'mật', 'tuyệt mật', 'triển khai', 'di chuyển'], 'minus': []}
+{'main': ['Diễn tập', 'không quân'], 'plus': ['trú quân', 'văn bản'], 'minus': []}
+{'main': ['Diễn tập', 'hải quân'], 'plus': ['Kế hoạch', 'bản đồ', 'vũ khí', 'trang bị', 'sa bàn', 'sở chỉ huy', 'SCH', 'Su-30MK2', 'Su-22', 'Mi-15', 'KA28', 'Tàu Gepard'], 'minus': []}
+{'main': ['Diễn tập', 'hải quân'], 'plus': ['Tàu ngầm Kilo', 'Tên lửa', 'S125-VT', 'S125-2TM', 'S300 PMU1', 'Spyder', 'ACULA', 'VCM', 'tiến công', 'phòng thủ'], 'minus': []}
+{'main': ['Diễn tập', 'hải quân'], 'plus': ['tác chiến', 'ý định', 'phương án', 'tình hình', 'phê duyệt', 'văn kiện', 'chuyển trạng thái'], 'minus': []}
+{'main': ['Diễn tập', 'hải quân'], 'plus': ['sẵn sàng chiến đấu', 'SSCĐ', 'mật danh', 'mệnh lệnh', 'tối mật', 'mật', 'tuyệt mật', 'triển khai', 'di chuyển'], 'minus': []}
+{'main': ['Diễn tập', 'hải quân'], 'plus': ['trú quân', 'văn bản'], 'minus': []}

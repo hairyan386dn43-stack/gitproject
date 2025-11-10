@@ -1,0 +1,823 @@
+{'main': 'Khánh Hòa', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn', 'giáng chức'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Khánh Hòa', 'plus': ['tham nhũng', 'cửa quyền', 'cảnh cáo', 'cách chức', 'tham ô'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Khánh Hòa', 'plus': ['lấn chiếm', 'cướp tiền', 'khiển trách', 'gây thất thoát'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Khánh Hòa', 'plus': ['cướp đất', 'đàn áp', 'xây dựng trái phép', 'tranh chấp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Khánh Hòa', 'plus': ['yêu cầu chính quyền', 'ô nhiễm', 'bao che', 'phản ánh', 'bức xúc'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Khánh Hòa', 'plus': ['vượt biên', 'hoạt động trái phép', 'tranh chấp', 'xung đột'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Khánh Hòa', 'plus': ['bạo loạn', 'diễn tập', 'biểu tình', 'xâm nhập trái phép'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Khánh Hòa', 'plus': ['khiếu kiện', 'bất ổn', 'bắt giữ', 'chiếm dụng đất', 'khiếu nại'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Khánh Hòa', 'plus': ['chiếm đất', 'băng rôn', 'cưỡng chế', 'kêu cứu', 'tụ tập', 'tập trung'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Khánh Hòa', 'plus': ['đàn áp', 'phản đối', 'vi phạm nhân quyền', 'đòi quyền lợi'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Khánh Hòa', 'plus': ['tù nhân lương tâm', 'TNLT', 'tự do tôn giáo', 'sách nhiễu'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Khánh Hòa', 'plus': ['dân tộc thiểu số', 'sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nha Trang', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn', 'giáng chức'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nha Trang', 'plus': ['tham nhũng', 'cửa quyền', 'cảnh cáo', 'cách chức', 'tham ô'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nha Trang', 'plus': ['lấn chiếm', 'cướp tiền', 'khiển trách', 'gây thất thoát'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nha Trang', 'plus': ['cướp đất', 'đàn áp', 'xây dựng trái phép', 'tranh chấp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nha Trang', 'plus': ['yêu cầu chính quyền', 'ô nhiễm', 'bao che', 'phản ánh', 'bức xúc'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nha Trang', 'plus': ['vượt biên', 'hoạt động trái phép', 'tranh chấp', 'xung đột'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nha Trang', 'plus': ['bạo loạn', 'diễn tập', 'biểu tình', 'xâm nhập trái phép'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nha Trang', 'plus': ['khiếu kiện', 'bất ổn', 'bắt giữ', 'chiếm dụng đất', 'khiếu nại'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nha Trang', 'plus': ['chiếm đất', 'băng rôn', 'cưỡng chế', 'kêu cứu', 'tụ tập', 'tập trung'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nha Trang', 'plus': ['đàn áp', 'phản đối', 'vi phạm nhân quyền', 'đòi quyền lợi'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nha Trang', 'plus': ['tù nhân lương tâm', 'TNLT', 'tự do tôn giáo', 'sách nhiễu'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nha Trang', 'plus': ['dân tộc thiểu số', 'sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Nha Trang', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Nha Trang', 'plus': ['giáng chức', 'tham nhũng', 'cửa quyền', 'cảnh cáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Nha Trang', 'plus': ['cách chức', 'tham ô', 'lấn chiếm', 'cướp tiền', 'khiển trách'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Nha Trang', 'plus': ['gây thất thoát', 'cướp đất', 'đàn áp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Nha Trang', 'plus': ['xây dựng trái phép', 'tranh chấp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Nha Trang', 'plus': ['yêu cầu chính quyền', 'ô nhiễm', 'bao che', 'phản ánh'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Nha Trang', 'plus': ['bức xúc', 'vượt biên', 'hoạt động trái phép', 'tranh chấp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Nha Trang', 'plus': ['xung đột', 'bạo loạn', 'diễn tập', 'biểu tình'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Nha Trang', 'plus': ['xâm nhập trái phép', 'khiếu kiện', 'bất ổn', 'bắt giữ'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Nha Trang', 'plus': ['chiếm dụng đất', 'khiếu nại', 'chiếm đất', 'băng rôn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Nha Trang', 'plus': ['cưỡng chế', 'kêu cứu', 'tụ tập', 'tập trung', 'đàn áp', 'phản đối'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Nha Trang', 'plus': ['vi phạm nhân quyền', 'đòi quyền lợi'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Nha Trang', 'plus': ['tù nhân lương tâm', 'TNLT', 'tự do tôn giáo', 'sách nhiễu'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Nha Trang', 'plus': ['dân tộc thiểu số', 'sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tây Nha Trang', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tây Nha Trang', 'plus': ['giáng chức', 'tham nhũng', 'cửa quyền', 'cảnh cáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tây Nha Trang', 'plus': ['cách chức', 'tham ô', 'lấn chiếm', 'cướp tiền', 'khiển trách'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tây Nha Trang', 'plus': ['gây thất thoát', 'cướp đất', 'đàn áp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tây Nha Trang', 'plus': ['xây dựng trái phép', 'tranh chấp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tây Nha Trang', 'plus': ['yêu cầu chính quyền', 'ô nhiễm', 'bao che', 'phản ánh'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tây Nha Trang', 'plus': ['bức xúc', 'vượt biên', 'hoạt động trái phép', 'tranh chấp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tây Nha Trang', 'plus': ['xung đột', 'bạo loạn', 'diễn tập', 'biểu tình'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tây Nha Trang', 'plus': ['xâm nhập trái phép', 'khiếu kiện', 'bất ổn', 'bắt giữ'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tây Nha Trang', 'plus': ['chiếm dụng đất', 'khiếu nại', 'chiếm đất', 'băng rôn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tây Nha Trang', 'plus': ['cưỡng chế', 'kêu cứu', 'tụ tập', 'tập trung', 'đàn áp', 'phản đối'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tây Nha Trang', 'plus': ['vi phạm nhân quyền', 'đòi quyền lợi'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tây Nha Trang', 'plus': ['tù nhân lương tâm', 'TNLT', 'tự do tôn giáo', 'sách nhiễu'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tây Nha Trang', 'plus': ['dân tộc thiểu số', 'sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nam Nha Trang', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nam Nha Trang', 'plus': ['giáng chức', 'tham nhũng', 'cửa quyền', 'cảnh cáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nam Nha Trang', 'plus': ['cách chức', 'tham ô', 'lấn chiếm', 'cướp tiền', 'khiển trách'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nam Nha Trang', 'plus': ['gây thất thoát', 'cướp đất', 'đàn áp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nam Nha Trang', 'plus': ['xây dựng trái phép', 'tranh chấp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nam Nha Trang', 'plus': ['yêu cầu chính quyền', 'ô nhiễm', 'bao che', 'phản ánh'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nam Nha Trang', 'plus': ['bức xúc', 'vượt biên', 'hoạt động trái phép', 'tranh chấp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nam Nha Trang', 'plus': ['xung đột', 'bạo loạn', 'diễn tập', 'biểu tình'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nam Nha Trang', 'plus': ['xâm nhập trái phép', 'khiếu kiện', 'bất ổn', 'bắt giữ'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nam Nha Trang', 'plus': ['chiếm dụng đất', 'khiếu nại', 'chiếm đất', 'băng rôn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nam Nha Trang', 'plus': ['cưỡng chế', 'kêu cứu', 'tụ tập', 'tập trung', 'đàn áp', 'phản đối'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nam Nha Trang', 'plus': ['vi phạm nhân quyền', 'đòi quyền lợi'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nam Nha Trang', 'plus': ['tù nhân lương tâm', 'TNLT', 'tự do tôn giáo', 'sách nhiễu'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nam Nha Trang', 'plus': ['dân tộc thiểu số', 'sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Cam Ranh', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Cam Ranh', 'plus': ['giáng chức', 'tham nhũng', 'cửa quyền', 'cảnh cáo', 'cách chức'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Cam Ranh', 'plus': ['tham ô', 'lấn chiếm', 'cướp tiền', 'khiển trách'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Cam Ranh', 'plus': ['gây thất thoát', 'cướp đất', 'đàn áp', 'xây dựng trái phép'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Cam Ranh', 'plus': ['tranh chấp', 'yêu cầu chính quyền', 'ô nhiễm', 'bao che'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Cam Ranh', 'plus': ['phản ánh', 'bức xúc', 'vượt biên', 'hoạt động trái phép'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Cam Ranh', 'plus': ['tranh chấp', 'xung đột', 'bạo loạn', 'diễn tập', 'biểu tình'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Cam Ranh', 'plus': ['xâm nhập trái phép', 'khiếu kiện', 'bất ổn', 'bắt giữ'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Cam Ranh', 'plus': ['chiếm dụng đất', 'khiếu nại', 'chiếm đất', 'băng rôn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Cam Ranh', 'plus': ['cưỡng chế', 'kêu cứu', 'tụ tập', 'tập trung', 'đàn áp', 'phản đối'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Cam Ranh', 'plus': ['vi phạm nhân quyền', 'đòi quyền lợi'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Cam Ranh', 'plus': ['tù nhân lương tâm', 'TNLT', 'tự do tôn giáo', 'sách nhiễu'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Cam Ranh', 'plus': ['dân tộc thiểu số', 'sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Cam Ranh', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn', 'giáng chức'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Cam Ranh', 'plus': ['tham nhũng', 'cửa quyền', 'cảnh cáo', 'cách chức', 'tham ô'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Cam Ranh', 'plus': ['lấn chiếm', 'cướp tiền', 'khiển trách', 'gây thất thoát'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Cam Ranh', 'plus': ['cướp đất', 'đàn áp', 'xây dựng trái phép', 'tranh chấp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Cam Ranh', 'plus': ['yêu cầu chính quyền', 'ô nhiễm', 'bao che', 'phản ánh', 'bức xúc'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Cam Ranh', 'plus': ['vượt biên', 'hoạt động trái phép', 'tranh chấp', 'xung đột'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Cam Ranh', 'plus': ['bạo loạn', 'diễn tập', 'biểu tình', 'xâm nhập trái phép'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Cam Ranh', 'plus': ['khiếu kiện', 'bất ổn', 'bắt giữ', 'chiếm dụng đất', 'khiếu nại'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Cam Ranh', 'plus': ['chiếm đất', 'băng rôn', 'cưỡng chế', 'kêu cứu', 'tụ tập', 'tập trung'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Cam Ranh', 'plus': ['đàn áp', 'phản đối', 'vi phạm nhân quyền', 'đòi quyền lợi'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Cam Ranh', 'plus': ['tù nhân lương tâm', 'TNLT', 'tự do tôn giáo', 'sách nhiễu'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Cam Ranh', 'plus': ['dân tộc thiểu số', 'sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Cam Linh', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn', 'giáng chức'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Cam Linh', 'plus': ['tham nhũng', 'cửa quyền', 'cảnh cáo', 'cách chức', 'tham ô'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Cam Linh', 'plus': ['lấn chiếm', 'cướp tiền', 'khiển trách', 'gây thất thoát'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Cam Linh', 'plus': ['cướp đất', 'đàn áp', 'xây dựng trái phép', 'tranh chấp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Cam Linh', 'plus': ['yêu cầu chính quyền', 'ô nhiễm', 'bao che', 'phản ánh', 'bức xúc'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Cam Linh', 'plus': ['vượt biên', 'hoạt động trái phép', 'tranh chấp', 'xung đột'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Cam Linh', 'plus': ['bạo loạn', 'diễn tập', 'biểu tình', 'xâm nhập trái phép'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Cam Linh', 'plus': ['khiếu kiện', 'bất ổn', 'bắt giữ', 'chiếm dụng đất', 'khiếu nại'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Cam Linh', 'plus': ['chiếm đất', 'băng rôn', 'cưỡng chế', 'kêu cứu', 'tụ tập', 'tập trung'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Cam Linh', 'plus': ['đàn áp', 'phản đối', 'vi phạm nhân quyền', 'đòi quyền lợi'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Cam Linh', 'plus': ['tù nhân lương tâm', 'TNLT', 'tự do tôn giáo', 'sách nhiễu'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Cam Linh', 'plus': ['dân tộc thiểu số', 'sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Ba Ngòi', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn', 'giáng chức'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Ba Ngòi', 'plus': ['tham nhũng', 'cửa quyền', 'cảnh cáo', 'cách chức', 'tham ô', 'lấn chiếm'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Ba Ngòi', 'plus': ['cướp tiền', 'khiển trách', 'gây thất thoát', 'cướp đất', 'đàn áp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Ba Ngòi', 'plus': ['xây dựng trái phép', 'tranh chấp', 'yêu cầu chính quyền'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Ba Ngòi', 'plus': ['ô nhiễm', 'bao che', 'phản ánh', 'bức xúc', 'vượt biên'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Ba Ngòi', 'plus': ['hoạt động trái phép', 'tranh chấp', 'xung đột', 'bạo loạn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Ba Ngòi', 'plus': ['diễn tập', 'biểu tình', 'xâm nhập trái phép', 'khiếu kiện', 'bất ổn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Ba Ngòi', 'plus': ['bắt giữ', 'chiếm dụng đất', 'khiếu nại', 'chiếm đất', 'băng rôn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Ba Ngòi', 'plus': ['cưỡng chế', 'kêu cứu', 'tụ tập', 'tập trung', 'đàn áp', 'phản đối'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Ba Ngòi', 'plus': ['vi phạm nhân quyền', 'đòi quyền lợi', 'tù nhân lương tâm'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Ba Ngòi', 'plus': ['TNLT', 'tự do tôn giáo', 'sách nhiễu', 'dân tộc thiểu số'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Ba Ngòi', 'plus': ['sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nam Cam Ranh', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nam Cam Ranh', 'plus': ['giáng chức', 'tham nhũng', 'cửa quyền', 'cảnh cáo', 'cách chức'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nam Cam Ranh', 'plus': ['tham ô', 'lấn chiếm', 'cướp tiền', 'khiển trách'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nam Cam Ranh', 'plus': ['gây thất thoát', 'cướp đất', 'đàn áp', 'xây dựng trái phép'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nam Cam Ranh', 'plus': ['tranh chấp', 'yêu cầu chính quyền', 'ô nhiễm', 'bao che'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nam Cam Ranh', 'plus': ['phản ánh', 'bức xúc', 'vượt biên', 'hoạt động trái phép'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nam Cam Ranh', 'plus': ['tranh chấp', 'xung đột', 'bạo loạn', 'diễn tập', 'biểu tình'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nam Cam Ranh', 'plus': ['xâm nhập trái phép', 'khiếu kiện', 'bất ổn', 'bắt giữ'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nam Cam Ranh', 'plus': ['chiếm dụng đất', 'khiếu nại', 'chiếm đất', 'băng rôn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nam Cam Ranh', 'plus': ['cưỡng chế', 'kêu cứu', 'tụ tập', 'tập trung', 'đàn áp', 'phản đối'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nam Cam Ranh', 'plus': ['vi phạm nhân quyền', 'đòi quyền lợi'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nam Cam Ranh', 'plus': ['tù nhân lương tâm', 'TNLT', 'tự do tôn giáo', 'sách nhiễu'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nam Cam Ranh', 'plus': ['dân tộc thiểu số', 'sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Ninh Hòa', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Ninh Hòa', 'plus': ['giáng chức', 'tham nhũng', 'cửa quyền', 'cảnh cáo', 'cách chức'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Ninh Hòa', 'plus': ['tham ô', 'lấn chiếm', 'cướp tiền', 'khiển trách'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Ninh Hòa', 'plus': ['gây thất thoát', 'cướp đất', 'đàn áp', 'xây dựng trái phép'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Ninh Hòa', 'plus': ['tranh chấp', 'yêu cầu chính quyền', 'ô nhiễm', 'bao che'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Ninh Hòa', 'plus': ['phản ánh', 'bức xúc', 'vượt biên', 'hoạt động trái phép'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Ninh Hòa', 'plus': ['tranh chấp', 'xung đột', 'bạo loạn', 'diễn tập', 'biểu tình'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Ninh Hòa', 'plus': ['xâm nhập trái phép', 'khiếu kiện', 'bất ổn', 'bắt giữ'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Ninh Hòa', 'plus': ['chiếm dụng đất', 'khiếu nại', 'chiếm đất', 'băng rôn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Ninh Hòa', 'plus': ['cưỡng chế', 'kêu cứu', 'tụ tập', 'tập trung', 'đàn áp', 'phản đối'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Ninh Hòa', 'plus': ['vi phạm nhân quyền', 'đòi quyền lợi'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Ninh Hòa', 'plus': ['tù nhân lương tâm', 'TNLT', 'tự do tôn giáo', 'sách nhiễu'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Ninh Hòa', 'plus': ['dân tộc thiểu số', 'sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Ninh Hòa', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn', 'giáng chức'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Ninh Hòa', 'plus': ['tham nhũng', 'cửa quyền', 'cảnh cáo', 'cách chức', 'tham ô'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Ninh Hòa', 'plus': ['lấn chiếm', 'cướp tiền', 'khiển trách', 'gây thất thoát'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Ninh Hòa', 'plus': ['cướp đất', 'đàn áp', 'xây dựng trái phép', 'tranh chấp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Ninh Hòa', 'plus': ['yêu cầu chính quyền', 'ô nhiễm', 'bao che', 'phản ánh', 'bức xúc'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Ninh Hòa', 'plus': ['vượt biên', 'hoạt động trái phép', 'tranh chấp', 'xung đột'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Ninh Hòa', 'plus': ['bạo loạn', 'diễn tập', 'biểu tình', 'xâm nhập trái phép'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Ninh Hòa', 'plus': ['khiếu kiện', 'bất ổn', 'bắt giữ', 'chiếm dụng đất', 'khiếu nại'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Ninh Hòa', 'plus': ['chiếm đất', 'băng rôn', 'cưỡng chế', 'kêu cứu', 'tụ tập', 'tập trung'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Ninh Hòa', 'plus': ['đàn áp', 'phản đối', 'vi phạm nhân quyền', 'đòi quyền lợi'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Ninh Hòa', 'plus': ['tù nhân lương tâm', 'TNLT', 'tự do tôn giáo', 'sách nhiễu'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Ninh Hòa', 'plus': ['dân tộc thiểu số', 'sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tân Định', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn', 'giáng chức'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tân Định', 'plus': ['tham nhũng', 'cửa quyền', 'cảnh cáo', 'cách chức', 'tham ô'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tân Định', 'plus': ['lấn chiếm', 'cướp tiền', 'khiển trách', 'gây thất thoát'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tân Định', 'plus': ['cướp đất', 'đàn áp', 'xây dựng trái phép', 'tranh chấp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tân Định', 'plus': ['yêu cầu chính quyền', 'ô nhiễm', 'bao che', 'phản ánh', 'bức xúc'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tân Định', 'plus': ['vượt biên', 'hoạt động trái phép', 'tranh chấp', 'xung đột'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tân Định', 'plus': ['bạo loạn', 'diễn tập', 'biểu tình', 'xâm nhập trái phép'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tân Định', 'plus': ['khiếu kiện', 'bất ổn', 'bắt giữ', 'chiếm dụng đất', 'khiếu nại'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tân Định', 'plus': ['chiếm đất', 'băng rôn', 'cưỡng chế', 'kêu cứu', 'tụ tập', 'tập trung'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tân Định', 'plus': ['đàn áp', 'phản đối', 'vi phạm nhân quyền', 'đòi quyền lợi'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tân Định', 'plus': ['tù nhân lương tâm', 'TNLT', 'tự do tôn giáo', 'sách nhiễu'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tân Định', 'plus': ['dân tộc thiểu số', 'sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Đông Ninh Hòa', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Đông Ninh Hòa', 'plus': ['giáng chức', 'tham nhũng', 'cửa quyền', 'cảnh cáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Đông Ninh Hòa', 'plus': ['cách chức', 'tham ô', 'lấn chiếm', 'cướp tiền', 'khiển trách'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Đông Ninh Hòa', 'plus': ['gây thất thoát', 'cướp đất', 'đàn áp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Đông Ninh Hòa', 'plus': ['xây dựng trái phép', 'tranh chấp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Đông Ninh Hòa', 'plus': ['yêu cầu chính quyền', 'ô nhiễm', 'bao che', 'phản ánh'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Đông Ninh Hòa', 'plus': ['bức xúc', 'vượt biên', 'hoạt động trái phép', 'tranh chấp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Đông Ninh Hòa', 'plus': ['xung đột', 'bạo loạn', 'diễn tập', 'biểu tình'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Đông Ninh Hòa', 'plus': ['xâm nhập trái phép', 'khiếu kiện', 'bất ổn', 'bắt giữ'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Đông Ninh Hòa', 'plus': ['chiếm dụng đất', 'khiếu nại', 'chiếm đất', 'băng rôn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Đông Ninh Hòa', 'plus': ['cưỡng chế', 'kêu cứu', 'tụ tập', 'tập trung', 'đàn áp', 'phản đối'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Đông Ninh Hòa', 'plus': ['vi phạm nhân quyền', 'đòi quyền lợi'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Đông Ninh Hòa', 'plus': ['tù nhân lương tâm', 'TNLT', 'tự do tôn giáo', 'sách nhiễu'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Đông Ninh Hòa', 'plus': ['dân tộc thiểu số', 'sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Hòa Thắng', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn', 'giáng chức'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Hòa Thắng', 'plus': ['tham nhũng', 'cửa quyền', 'cảnh cáo', 'cách chức', 'tham ô'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Hòa Thắng', 'plus': ['lấn chiếm', 'cướp tiền', 'khiển trách', 'gây thất thoát'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Hòa Thắng', 'plus': ['cướp đất', 'đàn áp', 'xây dựng trái phép', 'tranh chấp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Hòa Thắng', 'plus': ['yêu cầu chính quyền', 'ô nhiễm', 'bao che', 'phản ánh', 'bức xúc'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Hòa Thắng', 'plus': ['vượt biên', 'hoạt động trái phép', 'tranh chấp', 'xung đột'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Hòa Thắng', 'plus': ['bạo loạn', 'diễn tập', 'biểu tình', 'xâm nhập trái phép'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Hòa Thắng', 'plus': ['khiếu kiện', 'bất ổn', 'bắt giữ', 'chiếm dụng đất', 'khiếu nại'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Hòa Thắng', 'plus': ['chiếm đất', 'băng rôn', 'cưỡng chế', 'kêu cứu', 'tụ tập', 'tập trung'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Hòa Thắng', 'plus': ['đàn áp', 'phản đối', 'vi phạm nhân quyền', 'đòi quyền lợi'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Hòa Thắng', 'plus': ['tù nhân lương tâm', 'TNLT', 'tự do tôn giáo', 'sách nhiễu'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Hòa Thắng', 'plus': ['dân tộc thiểu số', 'sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nam Ninh Hòa', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nam Ninh Hòa', 'plus': ['giáng chức', 'tham nhũng', 'cửa quyền', 'cảnh cáo', 'cách chức'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nam Ninh Hòa', 'plus': ['tham ô', 'lấn chiếm', 'cướp tiền', 'khiển trách'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nam Ninh Hòa', 'plus': ['gây thất thoát', 'cướp đất', 'đàn áp', 'xây dựng trái phép'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nam Ninh Hòa', 'plus': ['tranh chấp', 'yêu cầu chính quyền', 'ô nhiễm', 'bao che'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nam Ninh Hòa', 'plus': ['phản ánh', 'bức xúc', 'vượt biên', 'hoạt động trái phép'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nam Ninh Hòa', 'plus': ['tranh chấp', 'xung đột', 'bạo loạn', 'diễn tập', 'biểu tình'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nam Ninh Hòa', 'plus': ['xâm nhập trái phép', 'khiếu kiện', 'bất ổn', 'bắt giữ'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nam Ninh Hòa', 'plus': ['chiếm dụng đất', 'khiếu nại', 'chiếm đất', 'băng rôn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nam Ninh Hòa', 'plus': ['cưỡng chế', 'kêu cứu', 'tụ tập', 'tập trung', 'đàn áp', 'phản đối'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nam Ninh Hòa', 'plus': ['vi phạm nhân quyền', 'đòi quyền lợi'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nam Ninh Hòa', 'plus': ['tù nhân lương tâm', 'TNLT', 'tự do tôn giáo', 'sách nhiễu'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nam Ninh Hòa', 'plus': ['dân tộc thiểu số', 'sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tây Ninh Hòa', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tây Ninh Hòa', 'plus': ['giáng chức', 'tham nhũng', 'cửa quyền', 'cảnh cáo', 'cách chức'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tây Ninh Hòa', 'plus': ['tham ô', 'lấn chiếm', 'cướp tiền', 'khiển trách'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tây Ninh Hòa', 'plus': ['gây thất thoát', 'cướp đất', 'đàn áp', 'xây dựng trái phép'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tây Ninh Hòa', 'plus': ['tranh chấp', 'yêu cầu chính quyền', 'ô nhiễm', 'bao che'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tây Ninh Hòa', 'plus': ['phản ánh', 'bức xúc', 'vượt biên', 'hoạt động trái phép'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tây Ninh Hòa', 'plus': ['tranh chấp', 'xung đột', 'bạo loạn', 'diễn tập', 'biểu tình'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tây Ninh Hòa', 'plus': ['xâm nhập trái phép', 'khiếu kiện', 'bất ổn', 'bắt giữ'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tây Ninh Hòa', 'plus': ['chiếm dụng đất', 'khiếu nại', 'chiếm đất', 'băng rôn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tây Ninh Hòa', 'plus': ['cưỡng chế', 'kêu cứu', 'tụ tập', 'tập trung', 'đàn áp', 'phản đối'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tây Ninh Hòa', 'plus': ['vi phạm nhân quyền', 'đòi quyền lợi'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tây Ninh Hòa', 'plus': ['tù nhân lương tâm', 'TNLT', 'tự do tôn giáo', 'sách nhiễu'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tây Ninh Hòa', 'plus': ['dân tộc thiểu số', 'sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Hòa Trị', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn', 'giáng chức'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Hòa Trị', 'plus': ['tham nhũng', 'cửa quyền', 'cảnh cáo', 'cách chức', 'tham ô', 'lấn chiếm'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Hòa Trị', 'plus': ['cướp tiền', 'khiển trách', 'gây thất thoát', 'cướp đất', 'đàn áp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Hòa Trị', 'plus': ['xây dựng trái phép', 'tranh chấp', 'yêu cầu chính quyền'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Hòa Trị', 'plus': ['ô nhiễm', 'bao che', 'phản ánh', 'bức xúc', 'vượt biên'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Hòa Trị', 'plus': ['hoạt động trái phép', 'tranh chấp', 'xung đột', 'bạo loạn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Hòa Trị', 'plus': ['diễn tập', 'biểu tình', 'xâm nhập trái phép', 'khiếu kiện', 'bất ổn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Hòa Trị', 'plus': ['bắt giữ', 'chiếm dụng đất', 'khiếu nại', 'chiếm đất', 'băng rôn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Hòa Trị', 'plus': ['cưỡng chế', 'kêu cứu', 'tụ tập', 'tập trung', 'đàn áp', 'phản đối'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Hòa Trị', 'plus': ['vi phạm nhân quyền', 'đòi quyền lợi', 'tù nhân lương tâm'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Hòa Trị', 'plus': ['TNLT', 'tự do tôn giáo', 'sách nhiễu', 'dân tộc thiểu số'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Hòa Trị', 'plus': ['sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Đại Lãnh', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn', 'giáng chức'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Đại Lãnh', 'plus': ['tham nhũng', 'cửa quyền', 'cảnh cáo', 'cách chức', 'tham ô'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Đại Lãnh', 'plus': ['lấn chiếm', 'cướp tiền', 'khiển trách', 'gây thất thoát'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Đại Lãnh', 'plus': ['cướp đất', 'đàn áp', 'xây dựng trái phép', 'tranh chấp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Đại Lãnh', 'plus': ['yêu cầu chính quyền', 'ô nhiễm', 'bao che', 'phản ánh', 'bức xúc'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Đại Lãnh', 'plus': ['vượt biên', 'hoạt động trái phép', 'tranh chấp', 'xung đột'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Đại Lãnh', 'plus': ['bạo loạn', 'diễn tập', 'biểu tình', 'xâm nhập trái phép'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Đại Lãnh', 'plus': ['khiếu kiện', 'bất ổn', 'bắt giữ', 'chiếm dụng đất', 'khiếu nại'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Đại Lãnh', 'plus': ['chiếm đất', 'băng rôn', 'cưỡng chế', 'kêu cứu', 'tụ tập', 'tập trung'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Đại Lãnh', 'plus': ['đàn áp', 'phản đối', 'vi phạm nhân quyền', 'đòi quyền lợi'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Đại Lãnh', 'plus': ['tù nhân lương tâm', 'TNLT', 'tự do tôn giáo', 'sách nhiễu'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Đại Lãnh', 'plus': ['dân tộc thiểu số', 'sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tứ Bông', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn', 'giáng chức'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tứ Bông', 'plus': ['tham nhũng', 'cửa quyền', 'cảnh cáo', 'cách chức', 'tham ô', 'lấn chiếm'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tứ Bông', 'plus': ['cướp tiền', 'khiển trách', 'gây thất thoát', 'cướp đất', 'đàn áp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tứ Bông', 'plus': ['xây dựng trái phép', 'tranh chấp', 'yêu cầu chính quyền'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tứ Bông', 'plus': ['ô nhiễm', 'bao che', 'phản ánh', 'bức xúc', 'vượt biên'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tứ Bông', 'plus': ['hoạt động trái phép', 'tranh chấp', 'xung đột', 'bạo loạn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tứ Bông', 'plus': ['diễn tập', 'biểu tình', 'xâm nhập trái phép', 'khiếu kiện', 'bất ổn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tứ Bông', 'plus': ['bắt giữ', 'chiếm dụng đất', 'khiếu nại', 'chiếm đất', 'băng rôn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tứ Bông', 'plus': ['cưỡng chế', 'kêu cứu', 'tụ tập', 'tập trung', 'đàn áp', 'phản đối'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tứ Bông', 'plus': ['vi phạm nhân quyền', 'đòi quyền lợi', 'tù nhân lương tâm'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tứ Bông', 'plus': ['TNLT', 'tự do tôn giáo', 'sách nhiễu', 'dân tộc thiểu số'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tứ Bông', 'plus': ['sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Vạn Thắng', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn', 'giáng chức'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Vạn Thắng', 'plus': ['tham nhũng', 'cửa quyền', 'cảnh cáo', 'cách chức', 'tham ô'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Vạn Thắng', 'plus': ['lấn chiếm', 'cướp tiền', 'khiển trách', 'gây thất thoát'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Vạn Thắng', 'plus': ['cướp đất', 'đàn áp', 'xây dựng trái phép', 'tranh chấp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Vạn Thắng', 'plus': ['yêu cầu chính quyền', 'ô nhiễm', 'bao che', 'phản ánh', 'bức xúc'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Vạn Thắng', 'plus': ['vượt biên', 'hoạt động trái phép', 'tranh chấp', 'xung đột'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Vạn Thắng', 'plus': ['bạo loạn', 'diễn tập', 'biểu tình', 'xâm nhập trái phép'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Vạn Thắng', 'plus': ['khiếu kiện', 'bất ổn', 'bắt giữ', 'chiếm dụng đất', 'khiếu nại'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Vạn Thắng', 'plus': ['chiếm đất', 'băng rôn', 'cưỡng chế', 'kêu cứu', 'tụ tập', 'tập trung'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Vạn Thắng', 'plus': ['đàn áp', 'phản đối', 'vi phạm nhân quyền', 'đòi quyền lợi'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Vạn Thắng', 'plus': ['tù nhân lương tâm', 'TNLT', 'tự do tôn giáo', 'sách nhiễu'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Vạn Thắng', 'plus': ['dân tộc thiểu số', 'sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Vạn Ninh', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn', 'giáng chức'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Vạn Ninh', 'plus': ['tham nhũng', 'cửa quyền', 'cảnh cáo', 'cách chức', 'tham ô'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Vạn Ninh', 'plus': ['lấn chiếm', 'cướp tiền', 'khiển trách', 'gây thất thoát'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Vạn Ninh', 'plus': ['cướp đất', 'đàn áp', 'xây dựng trái phép', 'tranh chấp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Vạn Ninh', 'plus': ['yêu cầu chính quyền', 'ô nhiễm', 'bao che', 'phản ánh', 'bức xúc'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Vạn Ninh', 'plus': ['vượt biên', 'hoạt động trái phép', 'tranh chấp', 'xung đột'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Vạn Ninh', 'plus': ['bạo loạn', 'diễn tập', 'biểu tình', 'xâm nhập trái phép'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Vạn Ninh', 'plus': ['khiếu kiện', 'bất ổn', 'bắt giữ', 'chiếm dụng đất', 'khiếu nại'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Vạn Ninh', 'plus': ['chiếm đất', 'băng rôn', 'cưỡng chế', 'kêu cứu', 'tụ tập', 'tập trung'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Vạn Ninh', 'plus': ['đàn áp', 'phản đối', 'vi phạm nhân quyền', 'đòi quyền lợi'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Vạn Ninh', 'plus': ['tù nhân lương tâm', 'TNLT', 'tự do tôn giáo', 'sách nhiễu'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Vạn Ninh', 'plus': ['dân tộc thiểu số', 'sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Vạn Hưng', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn', 'giáng chức'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Vạn Hưng', 'plus': ['tham nhũng', 'cửa quyền', 'cảnh cáo', 'cách chức', 'tham ô'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Vạn Hưng', 'plus': ['lấn chiếm', 'cướp tiền', 'khiển trách', 'gây thất thoát'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Vạn Hưng', 'plus': ['cướp đất', 'đàn áp', 'xây dựng trái phép', 'tranh chấp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Vạn Hưng', 'plus': ['yêu cầu chính quyền', 'ô nhiễm', 'bao che', 'phản ánh', 'bức xúc'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Vạn Hưng', 'plus': ['vượt biên', 'hoạt động trái phép', 'tranh chấp', 'xung đột'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Vạn Hưng', 'plus': ['bạo loạn', 'diễn tập', 'biểu tình', 'xâm nhập trái phép'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Vạn Hưng', 'plus': ['khiếu kiện', 'bất ổn', 'bắt giữ', 'chiếm dụng đất', 'khiếu nại'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Vạn Hưng', 'plus': ['chiếm đất', 'băng rôn', 'cưỡng chế', 'kêu cứu', 'tụ tập', 'tập trung'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Vạn Hưng', 'plus': ['đàn áp', 'phản đối', 'vi phạm nhân quyền', 'đòi quyền lợi'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Vạn Hưng', 'plus': ['tù nhân lương tâm', 'TNLT', 'tự do tôn giáo', 'sách nhiễu'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Vạn Hưng', 'plus': ['dân tộc thiểu số', 'sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Diên Khánh', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn', 'giáng chức'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Diên Khánh', 'plus': ['tham nhũng', 'cửa quyền', 'cảnh cáo', 'cách chức', 'tham ô'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Diên Khánh', 'plus': ['lấn chiếm', 'cướp tiền', 'khiển trách', 'gây thất thoát'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Diên Khánh', 'plus': ['cướp đất', 'đàn áp', 'xây dựng trái phép', 'tranh chấp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Diên Khánh', 'plus': ['yêu cầu chính quyền', 'ô nhiễm', 'bao che', 'phản ánh', 'bức xúc'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Diên Khánh', 'plus': ['vượt biên', 'hoạt động trái phép', 'tranh chấp', 'xung đột'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Diên Khánh', 'plus': ['bạo loạn', 'diễn tập', 'biểu tình', 'xâm nhập trái phép'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Diên Khánh', 'plus': ['khiếu kiện', 'bất ổn', 'bắt giữ', 'chiếm dụng đất', 'khiếu nại'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Diên Khánh', 'plus': ['chiếm đất', 'băng rôn', 'cưỡng chế', 'kêu cứu', 'tụ tập', 'tập trung'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Diên Khánh', 'plus': ['đàn áp', 'phản đối', 'vi phạm nhân quyền', 'đòi quyền lợi'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Diên Khánh', 'plus': ['tù nhân lương tâm', 'TNLT', 'tự do tôn giáo', 'sách nhiễu'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Diên Khánh', 'plus': ['dân tộc thiểu số', 'sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Diên Lạc', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn', 'giáng chức'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Diên Lạc', 'plus': ['tham nhũng', 'cửa quyền', 'cảnh cáo', 'cách chức', 'tham ô'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Diên Lạc', 'plus': ['lấn chiếm', 'cướp tiền', 'khiển trách', 'gây thất thoát'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Diên Lạc', 'plus': ['cướp đất', 'đàn áp', 'xây dựng trái phép', 'tranh chấp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Diên Lạc', 'plus': ['yêu cầu chính quyền', 'ô nhiễm', 'bao che', 'phản ánh', 'bức xúc'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Diên Lạc', 'plus': ['vượt biên', 'hoạt động trái phép', 'tranh chấp', 'xung đột'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Diên Lạc', 'plus': ['bạo loạn', 'diễn tập', 'biểu tình', 'xâm nhập trái phép'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Diên Lạc', 'plus': ['khiếu kiện', 'bất ổn', 'bắt giữ', 'chiếm dụng đất', 'khiếu nại'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Diên Lạc', 'plus': ['chiếm đất', 'băng rôn', 'cưỡng chế', 'kêu cứu', 'tụ tập', 'tập trung'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Diên Lạc', 'plus': ['đàn áp', 'phản đối', 'vi phạm nhân quyền', 'đòi quyền lợi'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Diên Lạc', 'plus': ['tù nhân lương tâm', 'TNLT', 'tự do tôn giáo', 'sách nhiễu'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Diên Lạc', 'plus': ['dân tộc thiểu số', 'sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Diên Điền', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn', 'giáng chức'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Diên Điền', 'plus': ['tham nhũng', 'cửa quyền', 'cảnh cáo', 'cách chức', 'tham ô'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Diên Điền', 'plus': ['lấn chiếm', 'cướp tiền', 'khiển trách', 'gây thất thoát'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Diên Điền', 'plus': ['cướp đất', 'đàn áp', 'xây dựng trái phép', 'tranh chấp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Diên Điền', 'plus': ['yêu cầu chính quyền', 'ô nhiễm', 'bao che', 'phản ánh', 'bức xúc'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Diên Điền', 'plus': ['vượt biên', 'hoạt động trái phép', 'tranh chấp', 'xung đột'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Diên Điền', 'plus': ['bạo loạn', 'diễn tập', 'biểu tình', 'xâm nhập trái phép'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Diên Điền', 'plus': ['khiếu kiện', 'bất ổn', 'bắt giữ', 'chiếm dụng đất', 'khiếu nại'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Diên Điền', 'plus': ['chiếm đất', 'băng rôn', 'cưỡng chế', 'kêu cứu', 'tụ tập', 'tập trung'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Diên Điền', 'plus': ['đàn áp', 'phản đối', 'vi phạm nhân quyền', 'đòi quyền lợi'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Diên Điền', 'plus': ['tù nhân lương tâm', 'TNLT', 'tự do tôn giáo', 'sách nhiễu'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Diên Điền', 'plus': ['dân tộc thiểu số', 'sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Diên Tân', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn', 'giáng chức'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Diên Tân', 'plus': ['tham nhũng', 'cửa quyền', 'cảnh cáo', 'cách chức', 'tham ô'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Diên Tân', 'plus': ['lấn chiếm', 'cướp tiền', 'khiển trách', 'gây thất thoát'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Diên Tân', 'plus': ['cướp đất', 'đàn áp', 'xây dựng trái phép', 'tranh chấp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Diên Tân', 'plus': ['yêu cầu chính quyền', 'ô nhiễm', 'bao che', 'phản ánh', 'bức xúc'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Diên Tân', 'plus': ['vượt biên', 'hoạt động trái phép', 'tranh chấp', 'xung đột'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Diên Tân', 'plus': ['bạo loạn', 'diễn tập', 'biểu tình', 'xâm nhập trái phép'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Diên Tân', 'plus': ['khiếu kiện', 'bất ổn', 'bắt giữ', 'chiếm dụng đất', 'khiếu nại'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Diên Tân', 'plus': ['chiếm đất', 'băng rôn', 'cưỡng chế', 'kêu cứu', 'tụ tập', 'tập trung'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Diên Tân', 'plus': ['đàn áp', 'phản đối', 'vi phạm nhân quyền', 'đòi quyền lợi'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Diên Tân', 'plus': ['tù nhân lương tâm', 'TNLT', 'tự do tôn giáo', 'sách nhiễu'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Diên Tân', 'plus': ['dân tộc thiểu số', 'sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Suối Hiệp', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn', 'giáng chức'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Suối Hiệp', 'plus': ['tham nhũng', 'cửa quyền', 'cảnh cáo', 'cách chức', 'tham ô'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Suối Hiệp', 'plus': ['lấn chiếm', 'cướp tiền', 'khiển trách', 'gây thất thoát'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Suối Hiệp', 'plus': ['cướp đất', 'đàn áp', 'xây dựng trái phép', 'tranh chấp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Suối Hiệp', 'plus': ['yêu cầu chính quyền', 'ô nhiễm', 'bao che', 'phản ánh', 'bức xúc'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Suối Hiệp', 'plus': ['vượt biên', 'hoạt động trái phép', 'tranh chấp', 'xung đột'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Suối Hiệp', 'plus': ['bạo loạn', 'diễn tập', 'biểu tình', 'xâm nhập trái phép'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Suối Hiệp', 'plus': ['khiếu kiện', 'bất ổn', 'bắt giữ', 'chiếm dụng đất', 'khiếu nại'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Suối Hiệp', 'plus': ['chiếm đất', 'băng rôn', 'cưỡng chế', 'kêu cứu', 'tụ tập', 'tập trung'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Suối Hiệp', 'plus': ['đàn áp', 'phản đối', 'vi phạm nhân quyền', 'đòi quyền lợi'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Suối Hiệp', 'plus': ['tù nhân lương tâm', 'TNLT', 'tự do tôn giáo', 'sách nhiễu'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Suối Hiệp', 'plus': ['dân tộc thiểu số', 'sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Suối Tiên', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn', 'giáng chức'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Suối Tiên', 'plus': ['tham nhũng', 'cửa quyền', 'cảnh cáo', 'cách chức', 'tham ô'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Suối Tiên', 'plus': ['lấn chiếm', 'cướp tiền', 'khiển trách', 'gây thất thoát'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Suối Tiên', 'plus': ['cướp đất', 'đàn áp', 'xây dựng trái phép', 'tranh chấp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Suối Tiên', 'plus': ['yêu cầu chính quyền', 'ô nhiễm', 'bao che', 'phản ánh', 'bức xúc'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Suối Tiên', 'plus': ['vượt biên', 'hoạt động trái phép', 'tranh chấp', 'xung đột'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Suối Tiên', 'plus': ['bạo loạn', 'diễn tập', 'biểu tình', 'xâm nhập trái phép'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Suối Tiên', 'plus': ['khiếu kiện', 'bất ổn', 'bắt giữ', 'chiếm dụng đất', 'khiếu nại'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Suối Tiên', 'plus': ['chiếm đất', 'băng rôn', 'cưỡng chế', 'kêu cứu', 'tụ tập', 'tập trung'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Suối Tiên', 'plus': ['đàn áp', 'phản đối', 'vi phạm nhân quyền', 'đòi quyền lợi'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Suối Tiên', 'plus': ['tù nhân lương tâm', 'TNLT', 'tự do tôn giáo', 'sách nhiễu'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Suối Tiên', 'plus': ['dân tộc thiểu số', 'sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Cam Lâm', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn', 'giáng chức'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Cam Lâm', 'plus': ['tham nhũng', 'cửa quyền', 'cảnh cáo', 'cách chức', 'tham ô', 'lấn chiếm'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Cam Lâm', 'plus': ['cướp tiền', 'khiển trách', 'gây thất thoát', 'cướp đất', 'đàn áp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Cam Lâm', 'plus': ['xây dựng trái phép', 'tranh chấp', 'yêu cầu chính quyền'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Cam Lâm', 'plus': ['ô nhiễm', 'bao che', 'phản ánh', 'bức xúc', 'vượt biên'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Cam Lâm', 'plus': ['hoạt động trái phép', 'tranh chấp', 'xung đột', 'bạo loạn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Cam Lâm', 'plus': ['diễn tập', 'biểu tình', 'xâm nhập trái phép', 'khiếu kiện', 'bất ổn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Cam Lâm', 'plus': ['bắt giữ', 'chiếm dụng đất', 'khiếu nại', 'chiếm đất', 'băng rôn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Cam Lâm', 'plus': ['cưỡng chế', 'kêu cứu', 'tụ tập', 'tập trung', 'đàn áp', 'phản đối'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Cam Lâm', 'plus': ['vi phạm nhân quyền', 'đòi quyền lợi', 'tù nhân lương tâm'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Cam Lâm', 'plus': ['TNLT', 'tự do tôn giáo', 'sách nhiễu', 'dân tộc thiểu số'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Cam Lâm', 'plus': ['sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Suối Dầu', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn', 'giáng chức'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Suối Dầu', 'plus': ['tham nhũng', 'cửa quyền', 'cảnh cáo', 'cách chức', 'tham ô'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Suối Dầu', 'plus': ['lấn chiếm', 'cướp tiền', 'khiển trách', 'gây thất thoát'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Suối Dầu', 'plus': ['cướp đất', 'đàn áp', 'xây dựng trái phép', 'tranh chấp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Suối Dầu', 'plus': ['yêu cầu chính quyền', 'ô nhiễm', 'bao che', 'phản ánh', 'bức xúc'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Suối Dầu', 'plus': ['vượt biên', 'hoạt động trái phép', 'tranh chấp', 'xung đột'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Suối Dầu', 'plus': ['bạo loạn', 'diễn tập', 'biểu tình', 'xâm nhập trái phép'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Suối Dầu', 'plus': ['khiếu kiện', 'bất ổn', 'bắt giữ', 'chiếm dụng đất', 'khiếu nại'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Suối Dầu', 'plus': ['chiếm đất', 'băng rôn', 'cưỡng chế', 'kêu cứu', 'tụ tập', 'tập trung'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Suối Dầu', 'plus': ['đàn áp', 'phản đối', 'vi phạm nhân quyền', 'đòi quyền lợi'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Suối Dầu', 'plus': ['tù nhân lương tâm', 'TNLT', 'tự do tôn giáo', 'sách nhiễu'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Suối Dầu', 'plus': ['dân tộc thiểu số', 'sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Cam An', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn', 'giáng chức'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Cam An', 'plus': ['tham nhũng', 'cửa quyền', 'cảnh cáo', 'cách chức', 'tham ô', 'lấn chiếm'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Cam An', 'plus': ['cướp tiền', 'khiển trách', 'gây thất thoát', 'cướp đất', 'đàn áp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Cam An', 'plus': ['xây dựng trái phép', 'tranh chấp', 'yêu cầu chính quyền'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Cam An', 'plus': ['ô nhiễm', 'bao che', 'phản ánh', 'bức xúc', 'vượt biên'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Cam An', 'plus': ['hoạt động trái phép', 'tranh chấp', 'xung đột', 'bạo loạn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Cam An', 'plus': ['diễn tập', 'biểu tình', 'xâm nhập trái phép', 'khiếu kiện', 'bất ổn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Cam An', 'plus': ['bắt giữ', 'chiếm dụng đất', 'khiếu nại', 'chiếm đất', 'băng rôn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Cam An', 'plus': ['cưỡng chế', 'kêu cứu', 'tụ tập', 'tập trung', 'đàn áp', 'phản đối'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Cam An', 'plus': ['vi phạm nhân quyền', 'đòi quyền lợi', 'tù nhân lương tâm', 'TNLT'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Cam An', 'plus': ['tự do tôn giáo', 'sách nhiễu', 'dân tộc thiểu số'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Cam An', 'plus': ['sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Cam Hiệp', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn', 'giáng chức'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Cam Hiệp', 'plus': ['tham nhũng', 'cửa quyền', 'cảnh cáo', 'cách chức', 'tham ô'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Cam Hiệp', 'plus': ['lấn chiếm', 'cướp tiền', 'khiển trách', 'gây thất thoát'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Cam Hiệp', 'plus': ['cướp đất', 'đàn áp', 'xây dựng trái phép', 'tranh chấp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Cam Hiệp', 'plus': ['yêu cầu chính quyền', 'ô nhiễm', 'bao che', 'phản ánh', 'bức xúc'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Cam Hiệp', 'plus': ['vượt biên', 'hoạt động trái phép', 'tranh chấp', 'xung đột'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Cam Hiệp', 'plus': ['bạo loạn', 'diễn tập', 'biểu tình', 'xâm nhập trái phép'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Cam Hiệp', 'plus': ['khiếu kiện', 'bất ổn', 'bắt giữ', 'chiếm dụng đất', 'khiếu nại'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Cam Hiệp', 'plus': ['chiếm đất', 'băng rôn', 'cưỡng chế', 'kêu cứu', 'tụ tập', 'tập trung'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Cam Hiệp', 'plus': ['đàn áp', 'phản đối', 'vi phạm nhân quyền', 'đòi quyền lợi'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Cam Hiệp', 'plus': ['tù nhân lương tâm', 'TNLT', 'tự do tôn giáo', 'sách nhiễu'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Cam Hiệp', 'plus': ['dân tộc thiểu số', 'sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Khánh Vĩnh', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Khánh Vĩnh', 'plus': ['giáng chức', 'tham nhũng', 'cửa quyền', 'cảnh cáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Khánh Vĩnh', 'plus': ['cách chức', 'tham ô', 'lấn chiếm', 'cướp tiền', 'khiển trách'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Khánh Vĩnh', 'plus': ['gây thất thoát', 'cướp đất', 'đàn áp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Khánh Vĩnh', 'plus': ['xây dựng trái phép', 'tranh chấp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Khánh Vĩnh', 'plus': ['yêu cầu chính quyền', 'ô nhiễm', 'bao che', 'phản ánh'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Khánh Vĩnh', 'plus': ['bức xúc', 'vượt biên', 'hoạt động trái phép'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Khánh Vĩnh', 'plus': ['tranh chấp', 'xung đột', 'bạo loạn', 'diễn tập', 'biểu tình'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Khánh Vĩnh', 'plus': ['xâm nhập trái phép', 'khiếu kiện', 'bất ổn', 'bắt giữ'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Khánh Vĩnh', 'plus': ['chiếm dụng đất', 'khiếu nại', 'chiếm đất', 'băng rôn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Khánh Vĩnh', 'plus': ['cưỡng chế', 'kêu cứu', 'tụ tập', 'tập trung', 'đàn áp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Khánh Vĩnh', 'plus': ['phản đối', 'vi phạm nhân quyền', 'đòi quyền lợi'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Khánh Vĩnh', 'plus': ['tù nhân lương tâm', 'TNLT', 'tự do tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Khánh Vĩnh', 'plus': ['sách nhiễu', 'dân tộc thiểu số', 'sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Trung Khánh Vĩnh', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Trung Khánh Vĩnh', 'plus': ['giáng chức', 'tham nhũng', 'cửa quyền', 'cảnh cáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Trung Khánh Vĩnh', 'plus': ['cách chức', 'tham ô', 'lấn chiếm', 'cướp tiền'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Trung Khánh Vĩnh', 'plus': ['khiển trách', 'gây thất thoát', 'cướp đất', 'đàn áp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Trung Khánh Vĩnh', 'plus': ['xây dựng trái phép', 'tranh chấp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Trung Khánh Vĩnh', 'plus': ['yêu cầu chính quyền', 'ô nhiễm', 'bao che', 'phản ánh'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Trung Khánh Vĩnh', 'plus': ['bức xúc', 'vượt biên', 'hoạt động trái phép'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Trung Khánh Vĩnh', 'plus': ['tranh chấp', 'xung đột', 'bạo loạn', 'diễn tập'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Trung Khánh Vĩnh', 'plus': ['biểu tình', 'xâm nhập trái phép', 'khiếu kiện'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Trung Khánh Vĩnh', 'plus': ['bất ổn', 'bắt giữ', 'chiếm dụng đất', 'khiếu nại'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Trung Khánh Vĩnh', 'plus': ['chiếm đất', 'băng rôn', 'cưỡng chế', 'kêu cứu', 'tụ tập'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Trung Khánh Vĩnh', 'plus': ['tập trung', 'đàn áp', 'phản đối', 'vi phạm nhân quyền'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Trung Khánh Vĩnh', 'plus': ['đòi quyền lợi', 'tù nhân lương tâm', 'TNLT'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Trung Khánh Vĩnh', 'plus': ['tự do tôn giáo', 'sách nhiễu', 'dân tộc thiểu số'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Trung Khánh Vĩnh', 'plus': ['sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nam Khánh Vĩnh', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nam Khánh Vĩnh', 'plus': ['giáng chức', 'tham nhũng', 'cửa quyền', 'cảnh cáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nam Khánh Vĩnh', 'plus': ['cách chức', 'tham ô', 'lấn chiếm', 'cướp tiền', 'khiển trách'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nam Khánh Vĩnh', 'plus': ['gây thất thoát', 'cướp đất', 'đàn áp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nam Khánh Vĩnh', 'plus': ['xây dựng trái phép', 'tranh chấp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nam Khánh Vĩnh', 'plus': ['yêu cầu chính quyền', 'ô nhiễm', 'bao che', 'phản ánh'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nam Khánh Vĩnh', 'plus': ['bức xúc', 'vượt biên', 'hoạt động trái phép'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nam Khánh Vĩnh', 'plus': ['tranh chấp', 'xung đột', 'bạo loạn', 'diễn tập', 'biểu tình'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nam Khánh Vĩnh', 'plus': ['xâm nhập trái phép', 'khiếu kiện', 'bất ổn', 'bắt giữ'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nam Khánh Vĩnh', 'plus': ['chiếm dụng đất', 'khiếu nại', 'chiếm đất', 'băng rôn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nam Khánh Vĩnh', 'plus': ['cưỡng chế', 'kêu cứu', 'tụ tập', 'tập trung', 'đàn áp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nam Khánh Vĩnh', 'plus': ['phản đối', 'vi phạm nhân quyền', 'đòi quyền lợi'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nam Khánh Vĩnh', 'plus': ['tù nhân lương tâm', 'TNLT', 'tự do tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Nam Khánh Vĩnh', 'plus': ['sách nhiễu', 'dân tộc thiểu số', 'sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Khánh Trung', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Khánh Trung', 'plus': ['giáng chức', 'tham nhũng', 'cửa quyền', 'cảnh cáo', 'cách chức'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Khánh Trung', 'plus': ['tham ô', 'lấn chiếm', 'cướp tiền', 'khiển trách'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Khánh Trung', 'plus': ['gây thất thoát', 'cướp đất', 'đàn áp', 'xây dựng trái phép'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Khánh Trung', 'plus': ['tranh chấp', 'yêu cầu chính quyền', 'ô nhiễm', 'bao che'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Khánh Trung', 'plus': ['phản ánh', 'bức xúc', 'vượt biên', 'hoạt động trái phép'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Khánh Trung', 'plus': ['tranh chấp', 'xung đột', 'bạo loạn', 'diễn tập', 'biểu tình'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Khánh Trung', 'plus': ['xâm nhập trái phép', 'khiếu kiện', 'bất ổn', 'bắt giữ'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Khánh Trung', 'plus': ['chiếm dụng đất', 'khiếu nại', 'chiếm đất', 'băng rôn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Khánh Trung', 'plus': ['cưỡng chế', 'kêu cứu', 'tụ tập', 'tập trung', 'đàn áp', 'phản đối'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Khánh Trung', 'plus': ['vi phạm nhân quyền', 'đòi quyền lợi'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Khánh Trung', 'plus': ['tù nhân lương tâm', 'TNLT', 'tự do tôn giáo', 'sách nhiễu'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Khánh Trung', 'plus': ['dân tộc thiểu số', 'sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Khánh Đông', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn', 'giáng chức'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Khánh Đông', 'plus': ['tham nhũng', 'cửa quyền', 'cảnh cáo', 'cách chức', 'tham ô'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Khánh Đông', 'plus': ['lấn chiếm', 'cướp tiền', 'khiển trách', 'gây thất thoát'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Khánh Đông', 'plus': ['cướp đất', 'đàn áp', 'xây dựng trái phép', 'tranh chấp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Khánh Đông', 'plus': ['yêu cầu chính quyền', 'ô nhiễm', 'bao che', 'phản ánh', 'bức xúc'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Khánh Đông', 'plus': ['vượt biên', 'hoạt động trái phép', 'tranh chấp', 'xung đột'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Khánh Đông', 'plus': ['bạo loạn', 'diễn tập', 'biểu tình', 'xâm nhập trái phép'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Khánh Đông', 'plus': ['khiếu kiện', 'bất ổn', 'bắt giữ', 'chiếm dụng đất', 'khiếu nại'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Khánh Đông', 'plus': ['chiếm đất', 'băng rôn', 'cưỡng chế', 'kêu cứu', 'tụ tập', 'tập trung'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Khánh Đông', 'plus': ['đàn áp', 'phản đối', 'vi phạm nhân quyền', 'đòi quyền lợi'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Khánh Đông', 'plus': ['tù nhân lương tâm', 'TNLT', 'tự do tôn giáo', 'sách nhiễu'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Khánh Đông', 'plus': ['dân tộc thiểu số', 'sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Khánh Sơn', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn', 'giáng chức'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Khánh Sơn', 'plus': ['tham nhũng', 'cửa quyền', 'cảnh cáo', 'cách chức', 'tham ô'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Khánh Sơn', 'plus': ['lấn chiếm', 'cướp tiền', 'khiển trách', 'gây thất thoát'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Khánh Sơn', 'plus': ['cướp đất', 'đàn áp', 'xây dựng trái phép', 'tranh chấp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Khánh Sơn', 'plus': ['yêu cầu chính quyền', 'ô nhiễm', 'bao che', 'phản ánh', 'bức xúc'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Khánh Sơn', 'plus': ['vượt biên', 'hoạt động trái phép', 'tranh chấp', 'xung đột'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Khánh Sơn', 'plus': ['bạo loạn', 'diễn tập', 'biểu tình', 'xâm nhập trái phép'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Khánh Sơn', 'plus': ['khiếu kiện', 'bất ổn', 'bắt giữ', 'chiếm dụng đất', 'khiếu nại'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Khánh Sơn', 'plus': ['chiếm đất', 'băng rôn', 'cưỡng chế', 'kêu cứu', 'tụ tập', 'tập trung'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Khánh Sơn', 'plus': ['đàn áp', 'phản đối', 'vi phạm nhân quyền', 'đòi quyền lợi'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Khánh Sơn', 'plus': ['tù nhân lương tâm', 'TNLT', 'tự do tôn giáo', 'sách nhiễu'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Khánh Sơn', 'plus': ['dân tộc thiểu số', 'sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Đông Khánh Sơn', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Đông Khánh Sơn', 'plus': ['giáng chức', 'tham nhũng', 'cửa quyền', 'cảnh cáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Đông Khánh Sơn', 'plus': ['cách chức', 'tham ô', 'lấn chiếm', 'cướp tiền', 'khiển trách'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Đông Khánh Sơn', 'plus': ['gây thất thoát', 'cướp đất', 'đàn áp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Đông Khánh Sơn', 'plus': ['xây dựng trái phép', 'tranh chấp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Đông Khánh Sơn', 'plus': ['yêu cầu chính quyền', 'ô nhiễm', 'bao che', 'phản ánh'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Đông Khánh Sơn', 'plus': ['bức xúc', 'vượt biên', 'hoạt động trái phép'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Đông Khánh Sơn', 'plus': ['tranh chấp', 'xung đột', 'bạo loạn', 'diễn tập', 'biểu tình'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Đông Khánh Sơn', 'plus': ['xâm nhập trái phép', 'khiếu kiện', 'bất ổn', 'bắt giữ'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Đông Khánh Sơn', 'plus': ['chiếm dụng đất', 'khiếu nại', 'chiếm đất', 'băng rôn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Đông Khánh Sơn', 'plus': ['cưỡng chế', 'kêu cứu', 'tụ tập', 'tập trung', 'đàn áp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Đông Khánh Sơn', 'plus': ['phản đối', 'vi phạm nhân quyền', 'đòi quyền lợi'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Đông Khánh Sơn', 'plus': ['tù nhân lương tâm', 'TNLT', 'tự do tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Đông Khánh Sơn', 'plus': ['sách nhiễu', 'dân tộc thiểu số', 'sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tây Khánh Sơn', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tây Khánh Sơn', 'plus': ['giáng chức', 'tham nhũng', 'cửa quyền', 'cảnh cáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tây Khánh Sơn', 'plus': ['cách chức', 'tham ô', 'lấn chiếm', 'cướp tiền', 'khiển trách'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tây Khánh Sơn', 'plus': ['gây thất thoát', 'cướp đất', 'đàn áp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tây Khánh Sơn', 'plus': ['xây dựng trái phép', 'tranh chấp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tây Khánh Sơn', 'plus': ['yêu cầu chính quyền', 'ô nhiễm', 'bao che', 'phản ánh'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tây Khánh Sơn', 'plus': ['bức xúc', 'vượt biên', 'hoạt động trái phép', 'tranh chấp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tây Khánh Sơn', 'plus': ['xung đột', 'bạo loạn', 'diễn tập', 'biểu tình'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tây Khánh Sơn', 'plus': ['xâm nhập trái phép', 'khiếu kiện', 'bất ổn', 'bắt giữ'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tây Khánh Sơn', 'plus': ['chiếm dụng đất', 'khiếu nại', 'chiếm đất', 'băng rôn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tây Khánh Sơn', 'plus': ['cưỡng chế', 'kêu cứu', 'tụ tập', 'tập trung', 'đàn áp', 'phản đối'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tây Khánh Sơn', 'plus': ['vi phạm nhân quyền', 'đòi quyền lợi'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tây Khánh Sơn', 'plus': ['tù nhân lương tâm', 'TNLT', 'tự do tôn giáo', 'sách nhiễu'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Tây Khánh Sơn', 'plus': ['dân tộc thiểu số', 'sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Đặc khu Trường Sa', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Đặc khu Trường Sa', 'plus': ['giáng chức', 'tham nhũng', 'cửa quyền', 'cảnh cáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Đặc khu Trường Sa', 'plus': ['cách chức', 'tham ô', 'lấn chiếm', 'cướp tiền'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Đặc khu Trường Sa', 'plus': ['khiển trách', 'gây thất thoát', 'cướp đất', 'đàn áp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Đặc khu Trường Sa', 'plus': ['xây dựng trái phép', 'tranh chấp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Đặc khu Trường Sa', 'plus': ['yêu cầu chính quyền', 'ô nhiễm', 'bao che', 'phản ánh'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Đặc khu Trường Sa', 'plus': ['bức xúc', 'vượt biên', 'hoạt động trái phép'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Đặc khu Trường Sa', 'plus': ['tranh chấp', 'xung đột', 'bạo loạn', 'diễn tập'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Đặc khu Trường Sa', 'plus': ['biểu tình', 'xâm nhập trái phép', 'khiếu kiện'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Đặc khu Trường Sa', 'plus': ['bất ổn', 'bắt giữ', 'chiếm dụng đất', 'khiếu nại'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Đặc khu Trường Sa', 'plus': ['chiếm đất', 'băng rôn', 'cưỡng chế', 'kêu cứu', 'tụ tập'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Đặc khu Trường Sa', 'plus': ['tập trung', 'đàn áp', 'phản đối', 'vi phạm nhân quyền'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Đặc khu Trường Sa', 'plus': ['đòi quyền lợi', 'tù nhân lương tâm', 'TNLT'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Đặc khu Trường Sa', 'plus': ['tự do tôn giáo', 'sách nhiễu', 'dân tộc thiểu số'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Đặc khu Trường Sa', 'plus': ['sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước Trung', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước Trung', 'plus': ['giáng chức', 'tham nhũng', 'cửa quyền', 'cảnh cáo', 'cách chức'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước Trung', 'plus': ['tham ô', 'lấn chiếm', 'cướp tiền', 'khiển trách'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước Trung', 'plus': ['gây thất thoát', 'cướp đất', 'đàn áp', 'xây dựng trái phép'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước Trung', 'plus': ['tranh chấp', 'yêu cầu chính quyền', 'ô nhiễm', 'bao che'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước Trung', 'plus': ['phản ánh', 'bức xúc', 'vượt biên', 'hoạt động trái phép'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước Trung', 'plus': ['tranh chấp', 'xung đột', 'bạo loạn', 'diễn tập', 'biểu tình'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước Trung', 'plus': ['xâm nhập trái phép', 'khiếu kiện', 'bất ổn', 'bắt giữ'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước Trung', 'plus': ['chiếm dụng đất', 'khiếu nại', 'chiếm đất', 'băng rôn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước Trung', 'plus': ['cưỡng chế', 'kêu cứu', 'tụ tập', 'tập trung', 'đàn áp', 'phản đối'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước Trung', 'plus': ['vi phạm nhân quyền', 'đòi quyền lợi'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước Trung', 'plus': ['tù nhân lương tâm', 'TNLT', 'tự do tôn giáo', 'sách nhiễu'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước Trung', 'plus': ['dân tộc thiểu số', 'sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước Đông', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn', 'giáng chức'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước Đông', 'plus': ['tham nhũng', 'cửa quyền', 'cảnh cáo', 'cách chức', 'tham ô'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước Đông', 'plus': ['lấn chiếm', 'cướp tiền', 'khiển trách', 'gây thất thoát'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước Đông', 'plus': ['cướp đất', 'đàn áp', 'xây dựng trái phép', 'tranh chấp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước Đông', 'plus': ['yêu cầu chính quyền', 'ô nhiễm', 'bao che', 'phản ánh', 'bức xúc'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước Đông', 'plus': ['vượt biên', 'hoạt động trái phép', 'tranh chấp', 'xung đột'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước Đông', 'plus': ['bạo loạn', 'diễn tập', 'biểu tình', 'xâm nhập trái phép'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước Đông', 'plus': ['khiếu kiện', 'bất ổn', 'bắt giữ', 'chiếm dụng đất', 'khiếu nại'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước Đông', 'plus': ['chiếm đất', 'băng rôn', 'cưỡng chế', 'kêu cứu', 'tụ tập', 'tập trung'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước Đông', 'plus': ['đàn áp', 'phản đối', 'vi phạm nhân quyền', 'đòi quyền lợi'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước Đông', 'plus': ['tù nhân lương tâm', 'TNLT', 'tự do tôn giáo', 'sách nhiễu'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước Đông', 'plus': ['dân tộc thiểu số', 'sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước An', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn', 'giáng chức'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước An', 'plus': ['tham nhũng', 'cửa quyền', 'cảnh cáo', 'cách chức', 'tham ô'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước An', 'plus': ['lấn chiếm', 'cướp tiền', 'khiển trách', 'gây thất thoát'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước An', 'plus': ['cướp đất', 'đàn áp', 'xây dựng trái phép', 'tranh chấp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước An', 'plus': ['yêu cầu chính quyền', 'ô nhiễm', 'bao che', 'phản ánh', 'bức xúc'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước An', 'plus': ['vượt biên', 'hoạt động trái phép', 'tranh chấp', 'xung đột'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước An', 'plus': ['bạo loạn', 'diễn tập', 'biểu tình', 'xâm nhập trái phép'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước An', 'plus': ['khiếu kiện', 'bất ổn', 'bắt giữ', 'chiếm dụng đất', 'khiếu nại'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước An', 'plus': ['chiếm đất', 'băng rôn', 'cưỡng chế', 'kêu cứu', 'tụ tập', 'tập trung'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước An', 'plus': ['đàn áp', 'phản đối', 'vi phạm nhân quyền', 'đòi quyền lợi'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước An', 'plus': ['tù nhân lương tâm', 'TNLT', 'tự do tôn giáo', 'sách nhiễu'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước An', 'plus': ['dân tộc thiểu số', 'sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước Hải', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn', 'giáng chức'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước Hải', 'plus': ['tham nhũng', 'cửa quyền', 'cảnh cáo', 'cách chức', 'tham ô'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước Hải', 'plus': ['lấn chiếm', 'cướp tiền', 'khiển trách', 'gây thất thoát'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước Hải', 'plus': ['cướp đất', 'đàn áp', 'xây dựng trái phép', 'tranh chấp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước Hải', 'plus': ['yêu cầu chính quyền', 'ô nhiễm', 'bao che', 'phản ánh', 'bức xúc'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước Hải', 'plus': ['vượt biên', 'hoạt động trái phép', 'tranh chấp', 'xung đột'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước Hải', 'plus': ['bạo loạn', 'diễn tập', 'biểu tình', 'xâm nhập trái phép'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước Hải', 'plus': ['khiếu kiện', 'bất ổn', 'bắt giữ', 'chiếm dụng đất', 'khiếu nại'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước Hải', 'plus': ['chiếm đất', 'băng rôn', 'cưỡng chế', 'kêu cứu', 'tụ tập', 'tập trung'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước Hải', 'plus': ['đàn áp', 'phản đối', 'vi phạm nhân quyền', 'đòi quyền lợi'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước Hải', 'plus': ['tù nhân lương tâm', 'TNLT', 'tự do tôn giáo', 'sách nhiễu'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước Hải', 'plus': ['dân tộc thiểu số', 'sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phú Hữu', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn', 'giáng chức'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phú Hữu', 'plus': ['tham nhũng', 'cửa quyền', 'cảnh cáo', 'cách chức', 'tham ô', 'lấn chiếm'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phú Hữu', 'plus': ['cướp tiền', 'khiển trách', 'gây thất thoát', 'cướp đất', 'đàn áp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phú Hữu', 'plus': ['xây dựng trái phép', 'tranh chấp', 'yêu cầu chính quyền'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phú Hữu', 'plus': ['ô nhiễm', 'bao che', 'phản ánh', 'bức xúc', 'vượt biên'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phú Hữu', 'plus': ['hoạt động trái phép', 'tranh chấp', 'xung đột', 'bạo loạn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phú Hữu', 'plus': ['diễn tập', 'biểu tình', 'xâm nhập trái phép', 'khiếu kiện', 'bất ổn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phú Hữu', 'plus': ['bắt giữ', 'chiếm dụng đất', 'khiếu nại', 'chiếm đất', 'băng rôn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phú Hữu', 'plus': ['cưỡng chế', 'kêu cứu', 'tụ tập', 'tập trung', 'đàn áp', 'phản đối'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phú Hữu', 'plus': ['vi phạm nhân quyền', 'đòi quyền lợi', 'tù nhân lương tâm'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phú Hữu', 'plus': ['TNLT', 'tự do tôn giáo', 'sách nhiễu', 'dân tộc thiểu số'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phú Hữu', 'plus': ['sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phú Hòa', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn', 'giáng chức'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phú Hòa', 'plus': ['tham nhũng', 'cửa quyền', 'cảnh cáo', 'cách chức', 'tham ô', 'lấn chiếm'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phú Hòa', 'plus': ['cướp tiền', 'khiển trách', 'gây thất thoát', 'cướp đất', 'đàn áp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phú Hòa', 'plus': ['xây dựng trái phép', 'tranh chấp', 'yêu cầu chính quyền'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phú Hòa', 'plus': ['ô nhiễm', 'bao che', 'phản ánh', 'bức xúc', 'vượt biên'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phú Hòa', 'plus': ['hoạt động trái phép', 'tranh chấp', 'xung đột', 'bạo loạn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phú Hòa', 'plus': ['diễn tập', 'biểu tình', 'xâm nhập trái phép', 'khiếu kiện', 'bất ổn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phú Hòa', 'plus': ['bắt giữ', 'chiếm dụng đất', 'khiếu nại', 'chiếm đất', 'băng rôn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phú Hòa', 'plus': ['cưỡng chế', 'kêu cứu', 'tụ tập', 'tập trung', 'đàn áp', 'phản đối'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phú Hòa', 'plus': ['vi phạm nhân quyền', 'đòi quyền lợi', 'tù nhân lương tâm'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phú Hòa', 'plus': ['TNLT', 'tự do tôn giáo', 'sách nhiễu', 'dân tộc thiểu số'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phú Hòa', 'plus': ['sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phú Thịnh', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn', 'giáng chức'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phú Thịnh', 'plus': ['tham nhũng', 'cửa quyền', 'cảnh cáo', 'cách chức', 'tham ô'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phú Thịnh', 'plus': ['lấn chiếm', 'cướp tiền', 'khiển trách', 'gây thất thoát'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phú Thịnh', 'plus': ['cướp đất', 'đàn áp', 'xây dựng trái phép', 'tranh chấp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phú Thịnh', 'plus': ['yêu cầu chính quyền', 'ô nhiễm', 'bao che', 'phản ánh', 'bức xúc'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phú Thịnh', 'plus': ['vượt biên', 'hoạt động trái phép', 'tranh chấp', 'xung đột'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phú Thịnh', 'plus': ['bạo loạn', 'diễn tập', 'biểu tình', 'xâm nhập trái phép'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phú Thịnh', 'plus': ['khiếu kiện', 'bất ổn', 'bắt giữ', 'chiếm dụng đất', 'khiếu nại'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phú Thịnh', 'plus': ['chiếm đất', 'băng rôn', 'cưỡng chế', 'kêu cứu', 'tụ tập', 'tập trung'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phú Thịnh', 'plus': ['đàn áp', 'phản đối', 'vi phạm nhân quyền', 'đòi quyền lợi'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phú Thịnh', 'plus': ['tù nhân lương tâm', 'TNLT', 'tự do tôn giáo', 'sách nhiễu'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phú Thịnh', 'plus': ['dân tộc thiểu số', 'sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phú Lộc', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn', 'giáng chức'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phú Lộc', 'plus': ['tham nhũng', 'cửa quyền', 'cảnh cáo', 'cách chức', 'tham ô', 'lấn chiếm'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phú Lộc', 'plus': ['cướp tiền', 'khiển trách', 'gây thất thoát', 'cướp đất', 'đàn áp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phú Lộc', 'plus': ['xây dựng trái phép', 'tranh chấp', 'yêu cầu chính quyền'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phú Lộc', 'plus': ['ô nhiễm', 'bao che', 'phản ánh', 'bức xúc', 'vượt biên'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phú Lộc', 'plus': ['hoạt động trái phép', 'tranh chấp', 'xung đột', 'bạo loạn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phú Lộc', 'plus': ['diễn tập', 'biểu tình', 'xâm nhập trái phép', 'khiếu kiện', 'bất ổn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phú Lộc', 'plus': ['bắt giữ', 'chiếm dụng đất', 'khiếu nại', 'chiếm đất', 'băng rôn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phú Lộc', 'plus': ['cưỡng chế', 'kêu cứu', 'tụ tập', 'tập trung', 'đàn áp', 'phản đối'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phú Lộc', 'plus': ['vi phạm nhân quyền', 'đòi quyền lợi', 'tù nhân lương tâm'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phú Lộc', 'plus': ['TNLT', 'tự do tôn giáo', 'sách nhiễu', 'dân tộc thiểu số'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phú Lộc', 'plus': ['sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phú Tân', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn', 'giáng chức'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phú Tân', 'plus': ['tham nhũng', 'cửa quyền', 'cảnh cáo', 'cách chức', 'tham ô', 'lấn chiếm'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phú Tân', 'plus': ['cướp tiền', 'khiển trách', 'gây thất thoát', 'cướp đất', 'đàn áp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phú Tân', 'plus': ['xây dựng trái phép', 'tranh chấp', 'yêu cầu chính quyền'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phú Tân', 'plus': ['ô nhiễm', 'bao che', 'phản ánh', 'bức xúc', 'vượt biên'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phú Tân', 'plus': ['hoạt động trái phép', 'tranh chấp', 'xung đột', 'bạo loạn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phú Tân', 'plus': ['diễn tập', 'biểu tình', 'xâm nhập trái phép', 'khiếu kiện', 'bất ổn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phú Tân', 'plus': ['bắt giữ', 'chiếm dụng đất', 'khiếu nại', 'chiếm đất', 'băng rôn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phú Tân', 'plus': ['cưỡng chế', 'kêu cứu', 'tụ tập', 'tập trung', 'đàn áp', 'phản đối'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phú Tân', 'plus': ['vi phạm nhân quyền', 'đòi quyền lợi', 'tù nhân lương tâm'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phú Tân', 'plus': ['TNLT', 'tự do tôn giáo', 'sách nhiễu', 'dân tộc thiểu số'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phú Tân', 'plus': ['sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Xuân Ninh', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn', 'giáng chức'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Xuân Ninh', 'plus': ['tham nhũng', 'cửa quyền', 'cảnh cáo', 'cách chức', 'tham ô'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Xuân Ninh', 'plus': ['lấn chiếm', 'cướp tiền', 'khiển trách', 'gây thất thoát'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Xuân Ninh', 'plus': ['cướp đất', 'đàn áp', 'xây dựng trái phép', 'tranh chấp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Xuân Ninh', 'plus': ['yêu cầu chính quyền', 'ô nhiễm', 'bao che', 'phản ánh', 'bức xúc'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Xuân Ninh', 'plus': ['vượt biên', 'hoạt động trái phép', 'tranh chấp', 'xung đột'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Xuân Ninh', 'plus': ['bạo loạn', 'diễn tập', 'biểu tình', 'xâm nhập trái phép'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Xuân Ninh', 'plus': ['khiếu kiện', 'bất ổn', 'bắt giữ', 'chiếm dụng đất', 'khiếu nại'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Xuân Ninh', 'plus': ['chiếm đất', 'băng rôn', 'cưỡng chế', 'kêu cứu', 'tụ tập', 'tập trung'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Xuân Ninh', 'plus': ['đàn áp', 'phản đối', 'vi phạm nhân quyền', 'đòi quyền lợi'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Xuân Ninh', 'plus': ['tù nhân lương tâm', 'TNLT', 'tự do tôn giáo', 'sách nhiễu'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Xuân Ninh', 'plus': ['dân tộc thiểu số', 'sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước Thái', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn', 'giáng chức'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước Thái', 'plus': ['tham nhũng', 'cửa quyền', 'cảnh cáo', 'cách chức', 'tham ô'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước Thái', 'plus': ['lấn chiếm', 'cướp tiền', 'khiển trách', 'gây thất thoát'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước Thái', 'plus': ['cướp đất', 'đàn áp', 'xây dựng trái phép', 'tranh chấp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước Thái', 'plus': ['yêu cầu chính quyền', 'ô nhiễm', 'bao che', 'phản ánh', 'bức xúc'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước Thái', 'plus': ['vượt biên', 'hoạt động trái phép', 'tranh chấp', 'xung đột'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước Thái', 'plus': ['bạo loạn', 'diễn tập', 'biểu tình', 'xâm nhập trái phép'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước Thái', 'plus': ['khiếu kiện', 'bất ổn', 'bắt giữ', 'chiếm dụng đất', 'khiếu nại'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước Thái', 'plus': ['chiếm đất', 'băng rôn', 'cưỡng chế', 'kêu cứu', 'tụ tập', 'tập trung'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước Thái', 'plus': ['đàn áp', 'phản đối', 'vi phạm nhân quyền', 'đòi quyền lợi'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước Thái', 'plus': ['tù nhân lương tâm', 'TNLT', 'tự do tôn giáo', 'sách nhiễu'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước Thái', 'plus': ['dân tộc thiểu số', 'sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước Chỉ', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn', 'giáng chức'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước Chỉ', 'plus': ['tham nhũng', 'cửa quyền', 'cảnh cáo', 'cách chức', 'tham ô'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước Chỉ', 'plus': ['lấn chiếm', 'cướp tiền', 'khiển trách', 'gây thất thoát'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước Chỉ', 'plus': ['cướp đất', 'đàn áp', 'xây dựng trái phép', 'tranh chấp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước Chỉ', 'plus': ['yêu cầu chính quyền', 'ô nhiễm', 'bao che', 'phản ánh', 'bức xúc'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước Chỉ', 'plus': ['vượt biên', 'hoạt động trái phép', 'tranh chấp', 'xung đột'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước Chỉ', 'plus': ['bạo loạn', 'diễn tập', 'biểu tình', 'xâm nhập trái phép'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước Chỉ', 'plus': ['khiếu kiện', 'bất ổn', 'bắt giữ', 'chiếm dụng đất', 'khiếu nại'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước Chỉ', 'plus': ['chiếm đất', 'băng rôn', 'cưỡng chế', 'kêu cứu', 'tụ tập', 'tập trung'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước Chỉ', 'plus': ['đàn áp', 'phản đối', 'vi phạm nhân quyền', 'đòi quyền lợi'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước Chỉ', 'plus': ['tù nhân lương tâm', 'TNLT', 'tự do tôn giáo', 'sách nhiễu'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Phước Chỉ', 'plus': ['dân tộc thiểu số', 'sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Vĩnh Hòa', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn', 'giáng chức'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Vĩnh Hòa', 'plus': ['tham nhũng', 'cửa quyền', 'cảnh cáo', 'cách chức', 'tham ô'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Vĩnh Hòa', 'plus': ['lấn chiếm', 'cướp tiền', 'khiển trách', 'gây thất thoát'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Vĩnh Hòa', 'plus': ['cướp đất', 'đàn áp', 'xây dựng trái phép', 'tranh chấp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Vĩnh Hòa', 'plus': ['yêu cầu chính quyền', 'ô nhiễm', 'bao che', 'phản ánh', 'bức xúc'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Vĩnh Hòa', 'plus': ['vượt biên', 'hoạt động trái phép', 'tranh chấp', 'xung đột'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Vĩnh Hòa', 'plus': ['bạo loạn', 'diễn tập', 'biểu tình', 'xâm nhập trái phép'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Vĩnh Hòa', 'plus': ['khiếu kiện', 'bất ổn', 'bắt giữ', 'chiếm dụng đất', 'khiếu nại'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Vĩnh Hòa', 'plus': ['chiếm đất', 'băng rôn', 'cưỡng chế', 'kêu cứu', 'tụ tập', 'tập trung'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Vĩnh Hòa', 'plus': ['đàn áp', 'phản đối', 'vi phạm nhân quyền', 'đòi quyền lợi'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Vĩnh Hòa', 'plus': ['tù nhân lương tâm', 'TNLT', 'tự do tôn giáo', 'sách nhiễu'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Vĩnh Hòa', 'plus': ['dân tộc thiểu số', 'sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Xuân Tây', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn', 'giáng chức'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Xuân Tây', 'plus': ['tham nhũng', 'cửa quyền', 'cảnh cáo', 'cách chức', 'tham ô'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Xuân Tây', 'plus': ['lấn chiếm', 'cướp tiền', 'khiển trách', 'gây thất thoát'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Xuân Tây', 'plus': ['cướp đất', 'đàn áp', 'xây dựng trái phép', 'tranh chấp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Xuân Tây', 'plus': ['yêu cầu chính quyền', 'ô nhiễm', 'bao che', 'phản ánh', 'bức xúc'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Xuân Tây', 'plus': ['vượt biên', 'hoạt động trái phép', 'tranh chấp', 'xung đột'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Xuân Tây', 'plus': ['bạo loạn', 'diễn tập', 'biểu tình', 'xâm nhập trái phép'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Xuân Tây', 'plus': ['khiếu kiện', 'bất ổn', 'bắt giữ', 'chiếm dụng đất', 'khiếu nại'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Xuân Tây', 'plus': ['chiếm đất', 'băng rôn', 'cưỡng chế', 'kêu cứu', 'tụ tập', 'tập trung'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Xuân Tây', 'plus': ['đàn áp', 'phản đối', 'vi phạm nhân quyền', 'đòi quyền lợi'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Xuân Tây', 'plus': ['tù nhân lương tâm', 'TNLT', 'tự do tôn giáo', 'sách nhiễu'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Xuân Tây', 'plus': ['dân tộc thiểu số', 'sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Tân Hiệp', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Tân Hiệp', 'plus': ['giáng chức', 'tham nhũng', 'cửa quyền', 'cảnh cáo', 'cách chức'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Tân Hiệp', 'plus': ['tham ô', 'lấn chiếm', 'cướp tiền', 'khiển trách'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Tân Hiệp', 'plus': ['gây thất thoát', 'cướp đất', 'đàn áp', 'xây dựng trái phép'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Tân Hiệp', 'plus': ['tranh chấp', 'yêu cầu chính quyền', 'ô nhiễm', 'bao che'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Tân Hiệp', 'plus': ['phản ánh', 'bức xúc', 'vượt biên', 'hoạt động trái phép'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Tân Hiệp', 'plus': ['tranh chấp', 'xung đột', 'bạo loạn', 'diễn tập', 'biểu tình'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Tân Hiệp', 'plus': ['xâm nhập trái phép', 'khiếu kiện', 'bất ổn', 'bắt giữ'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Tân Hiệp', 'plus': ['chiếm dụng đất', 'khiếu nại', 'chiếm đất', 'băng rôn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Tân Hiệp', 'plus': ['cưỡng chế', 'kêu cứu', 'tụ tập', 'tập trung', 'đàn áp', 'phản đối'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Tân Hiệp', 'plus': ['vi phạm nhân quyền', 'đòi quyền lợi'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Tân Hiệp', 'plus': ['tù nhân lương tâm', 'TNLT', 'tự do tôn giáo', 'sách nhiễu'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Tân Hiệp', 'plus': ['dân tộc thiểu số', 'sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Sơn', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn', 'giáng chức'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Sơn', 'plus': ['tham nhũng', 'cửa quyền', 'cảnh cáo', 'cách chức', 'tham ô', 'lấn chiếm'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Sơn', 'plus': ['cướp tiền', 'khiển trách', 'gây thất thoát', 'cướp đất', 'đàn áp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Sơn', 'plus': ['xây dựng trái phép', 'tranh chấp', 'yêu cầu chính quyền'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Sơn', 'plus': ['ô nhiễm', 'bao che', 'phản ánh', 'bức xúc', 'vượt biên'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Sơn', 'plus': ['hoạt động trái phép', 'tranh chấp', 'xung đột', 'bạo loạn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Sơn', 'plus': ['diễn tập', 'biểu tình', 'xâm nhập trái phép', 'khiếu kiện', 'bất ổn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Sơn', 'plus': ['bắt giữ', 'chiếm dụng đất', 'khiếu nại', 'chiếm đất', 'băng rôn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Sơn', 'plus': ['cưỡng chế', 'kêu cứu', 'tụ tập', 'tập trung', 'đàn áp', 'phản đối'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Sơn', 'plus': ['vi phạm nhân quyền', 'đòi quyền lợi', 'tù nhân lương tâm'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Sơn', 'plus': ['TNLT', 'tự do tôn giáo', 'sách nhiễu', 'dân tộc thiểu số'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Sơn', 'plus': ['sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Vĩnh Phúc', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn', 'giáng chức'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Vĩnh Phúc', 'plus': ['tham nhũng', 'cửa quyền', 'cảnh cáo', 'cách chức', 'tham ô'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Vĩnh Phúc', 'plus': ['lấn chiếm', 'cướp tiền', 'khiển trách', 'gây thất thoát'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Vĩnh Phúc', 'plus': ['cướp đất', 'đàn áp', 'xây dựng trái phép', 'tranh chấp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Vĩnh Phúc', 'plus': ['yêu cầu chính quyền', 'ô nhiễm', 'bao che', 'phản ánh', 'bức xúc'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Vĩnh Phúc', 'plus': ['vượt biên', 'hoạt động trái phép', 'tranh chấp', 'xung đột'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Vĩnh Phúc', 'plus': ['bạo loạn', 'diễn tập', 'biểu tình', 'xâm nhập trái phép'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Vĩnh Phúc', 'plus': ['khiếu kiện', 'bất ổn', 'bắt giữ', 'chiếm dụng đất', 'khiếu nại'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Vĩnh Phúc', 'plus': ['chiếm đất', 'băng rôn', 'cưỡng chế', 'kêu cứu', 'tụ tập', 'tập trung'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Vĩnh Phúc', 'plus': ['đàn áp', 'phản đối', 'vi phạm nhân quyền', 'đòi quyền lợi'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Vĩnh Phúc', 'plus': ['tù nhân lương tâm', 'TNLT', 'tự do tôn giáo', 'sách nhiễu'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Vĩnh Phúc', 'plus': ['dân tộc thiểu số', 'sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Ninh Sơn', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn', 'giáng chức'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Ninh Sơn', 'plus': ['tham nhũng', 'cửa quyền', 'cảnh cáo', 'cách chức', 'tham ô'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Ninh Sơn', 'plus': ['lấn chiếm', 'cướp tiền', 'khiển trách', 'gây thất thoát'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Ninh Sơn', 'plus': ['cướp đất', 'đàn áp', 'xây dựng trái phép', 'tranh chấp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Ninh Sơn', 'plus': ['yêu cầu chính quyền', 'ô nhiễm', 'bao che', 'phản ánh', 'bức xúc'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Ninh Sơn', 'plus': ['vượt biên', 'hoạt động trái phép', 'tranh chấp', 'xung đột'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Ninh Sơn', 'plus': ['bạo loạn', 'diễn tập', 'biểu tình', 'xâm nhập trái phép'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Ninh Sơn', 'plus': ['khiếu kiện', 'bất ổn', 'bắt giữ', 'chiếm dụng đất', 'khiếu nại'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Ninh Sơn', 'plus': ['chiếm đất', 'băng rôn', 'cưỡng chế', 'kêu cứu', 'tụ tập', 'tập trung'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Ninh Sơn', 'plus': ['đàn áp', 'phản đối', 'vi phạm nhân quyền', 'đòi quyền lợi'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Ninh Sơn', 'plus': ['tù nhân lương tâm', 'TNLT', 'tự do tôn giáo', 'sách nhiễu'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Ninh Sơn', 'plus': ['dân tộc thiểu số', 'sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Lâm Sơn', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn', 'giáng chức'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Lâm Sơn', 'plus': ['tham nhũng', 'cửa quyền', 'cảnh cáo', 'cách chức', 'tham ô', 'lấn chiếm'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Lâm Sơn', 'plus': ['cướp tiền', 'khiển trách', 'gây thất thoát', 'cướp đất', 'đàn áp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Lâm Sơn', 'plus': ['xây dựng trái phép', 'tranh chấp', 'yêu cầu chính quyền'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Lâm Sơn', 'plus': ['ô nhiễm', 'bao che', 'phản ánh', 'bức xúc', 'vượt biên'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Lâm Sơn', 'plus': ['hoạt động trái phép', 'tranh chấp', 'xung đột', 'bạo loạn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Lâm Sơn', 'plus': ['diễn tập', 'biểu tình', 'xâm nhập trái phép', 'khiếu kiện', 'bất ổn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Lâm Sơn', 'plus': ['bắt giữ', 'chiếm dụng đất', 'khiếu nại', 'chiếm đất', 'băng rôn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Lâm Sơn', 'plus': ['cưỡng chế', 'kêu cứu', 'tụ tập', 'tập trung', 'đàn áp', 'phản đối'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Lâm Sơn', 'plus': ['vi phạm nhân quyền', 'đòi quyền lợi', 'tù nhân lương tâm'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Lâm Sơn', 'plus': ['TNLT', 'tự do tôn giáo', 'sách nhiễu', 'dân tộc thiểu số'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Lâm Sơn', 'plus': ['sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Anh Dũng', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn', 'giáng chức'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Anh Dũng', 'plus': ['tham nhũng', 'cửa quyền', 'cảnh cáo', 'cách chức', 'tham ô'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Anh Dũng', 'plus': ['lấn chiếm', 'cướp tiền', 'khiển trách', 'gây thất thoát'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Anh Dũng', 'plus': ['cướp đất', 'đàn áp', 'xây dựng trái phép', 'tranh chấp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Anh Dũng', 'plus': ['yêu cầu chính quyền', 'ô nhiễm', 'bao che', 'phản ánh', 'bức xúc'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Anh Dũng', 'plus': ['vượt biên', 'hoạt động trái phép', 'tranh chấp', 'xung đột'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Anh Dũng', 'plus': ['bạo loạn', 'diễn tập', 'biểu tình', 'xâm nhập trái phép'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Anh Dũng', 'plus': ['khiếu kiện', 'bất ổn', 'bắt giữ', 'chiếm dụng đất', 'khiếu nại'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Anh Dũng', 'plus': ['chiếm đất', 'băng rôn', 'cưỡng chế', 'kêu cứu', 'tụ tập', 'tập trung'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Anh Dũng', 'plus': ['đàn áp', 'phản đối', 'vi phạm nhân quyền', 'đòi quyền lợi'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Anh Dũng', 'plus': ['tù nhân lương tâm', 'TNLT', 'tự do tôn giáo', 'sách nhiễu'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Anh Dũng', 'plus': ['dân tộc thiểu số', 'sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Mỹ Sơn', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn', 'giáng chức'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Mỹ Sơn', 'plus': ['tham nhũng', 'cửa quyền', 'cảnh cáo', 'cách chức', 'tham ô', 'lấn chiếm'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Mỹ Sơn', 'plus': ['cướp tiền', 'khiển trách', 'gây thất thoát', 'cướp đất', 'đàn áp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Mỹ Sơn', 'plus': ['xây dựng trái phép', 'tranh chấp', 'yêu cầu chính quyền'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Mỹ Sơn', 'plus': ['ô nhiễm', 'bao che', 'phản ánh', 'bức xúc', 'vượt biên'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Mỹ Sơn', 'plus': ['hoạt động trái phép', 'tranh chấp', 'xung đột', 'bạo loạn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Mỹ Sơn', 'plus': ['diễn tập', 'biểu tình', 'xâm nhập trái phép', 'khiếu kiện', 'bất ổn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Mỹ Sơn', 'plus': ['bắt giữ', 'chiếm dụng đất', 'khiếu nại', 'chiếm đất', 'băng rôn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Mỹ Sơn', 'plus': ['cưỡng chế', 'kêu cứu', 'tụ tập', 'tập trung', 'đàn áp', 'phản đối'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Mỹ Sơn', 'plus': ['vi phạm nhân quyền', 'đòi quyền lợi', 'tù nhân lương tâm', 'TNLT'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Mỹ Sơn', 'plus': ['tự do tôn giáo', 'sách nhiễu', 'dân tộc thiểu số'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Mỹ Sơn', 'plus': ['sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Ái Đông', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Ái Đông', 'plus': ['giáng chức', 'tham nhũng', 'cửa quyền', 'cảnh cáo', 'cách chức'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Ái Đông', 'plus': ['tham ô', 'lấn chiếm', 'cướp tiền', 'khiển trách'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Ái Đông', 'plus': ['gây thất thoát', 'cướp đất', 'đàn áp', 'xây dựng trái phép'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Ái Đông', 'plus': ['tranh chấp', 'yêu cầu chính quyền', 'ô nhiễm', 'bao che'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Ái Đông', 'plus': ['phản ánh', 'bức xúc', 'vượt biên', 'hoạt động trái phép'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Ái Đông', 'plus': ['tranh chấp', 'xung đột', 'bạo loạn', 'diễn tập', 'biểu tình'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Ái Đông', 'plus': ['xâm nhập trái phép', 'khiếu kiện', 'bất ổn', 'bắt giữ'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Ái Đông', 'plus': ['chiếm dụng đất', 'khiếu nại', 'chiếm đất', 'băng rôn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Ái Đông', 'plus': ['cưỡng chế', 'kêu cứu', 'tụ tập', 'tập trung', 'đàn áp', 'phản đối'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Ái Đông', 'plus': ['vi phạm nhân quyền', 'đòi quyền lợi'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Ái Đông', 'plus': ['tù nhân lương tâm', 'TNLT', 'tự do tôn giáo', 'sách nhiễu'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Ái Đông', 'plus': ['dân tộc thiểu số', 'sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Ái', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn', 'giáng chức'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Ái', 'plus': ['tham nhũng', 'cửa quyền', 'cảnh cáo', 'cách chức', 'tham ô', 'lấn chiếm'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Ái', 'plus': ['cướp tiền', 'khiển trách', 'gây thất thoát', 'cướp đất', 'đàn áp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Ái', 'plus': ['xây dựng trái phép', 'tranh chấp', 'yêu cầu chính quyền'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Ái', 'plus': ['ô nhiễm', 'bao che', 'phản ánh', 'bức xúc', 'vượt biên'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Ái', 'plus': ['hoạt động trái phép', 'tranh chấp', 'xung đột', 'bạo loạn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Ái', 'plus': ['diễn tập', 'biểu tình', 'xâm nhập trái phép', 'khiếu kiện', 'bất ổn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Ái', 'plus': ['bắt giữ', 'chiếm dụng đất', 'khiếu nại', 'chiếm đất', 'băng rôn'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Ái', 'plus': ['cưỡng chế', 'kêu cứu', 'tụ tập', 'tập trung', 'đàn áp', 'phản đối'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Ái', 'plus': ['vi phạm nhân quyền', 'đòi quyền lợi', 'tù nhân lương tâm', 'TNLT'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Ái', 'plus': ['tự do tôn giáo', 'sách nhiễu', 'dân tộc thiểu số'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Ái', 'plus': ['sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Ái Tây', 'plus': ['sai phạm', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'ăn chặn', 'giáng chức'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Ái Tây', 'plus': ['tham nhũng', 'cửa quyền', 'cảnh cáo', 'cách chức', 'tham ô'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Ái Tây', 'plus': ['lấn chiếm', 'cướp tiền', 'khiển trách', 'gây thất thoát'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Ái Tây', 'plus': ['cướp đất', 'đàn áp', 'xây dựng trái phép', 'tranh chấp'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Ái Tây', 'plus': ['yêu cầu chính quyền', 'ô nhiễm', 'bao che', 'phản ánh', 'bức xúc'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Ái Tây', 'plus': ['vượt biên', 'hoạt động trái phép', 'tranh chấp', 'xung đột'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Ái Tây', 'plus': ['bạo loạn', 'diễn tập', 'biểu tình', 'xâm nhập trái phép'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Ái Tây', 'plus': ['khiếu kiện', 'bất ổn', 'bắt giữ', 'chiếm dụng đất', 'khiếu nại'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Ái Tây', 'plus': ['chiếm đất', 'băng rôn', 'cưỡng chế', 'kêu cứu', 'tụ tập', 'tập trung'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Ái Tây', 'plus': ['đàn áp', 'phản đối', 'vi phạm nhân quyền', 'đòi quyền lợi'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Ái Tây', 'plus': ['tù nhân lương tâm', 'TNLT', 'tự do tôn giáo', 'sách nhiễu'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}
+{'main': 'Bắc Ái Tây', 'plus': ['dân tộc thiểu số', 'sinh hoạt tôn giáo'], 'minus': ['bất động sản', 'bđs', 'nhà phố', 'bán đất', 'mặt tiền', 'xổ số']}

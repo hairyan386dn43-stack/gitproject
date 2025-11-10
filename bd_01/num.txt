@@ -1,0 +1,61 @@
+{'main': ['BĐ-25'], 'plus': ['Kế hoạch công tác quân sự', 'quốc phòng 2025', 'khung tập', 'Sẵn sàng chiến đấu', 'Sai lầm', 'Phản đối', 'Thất bại'], 'minus': []}
+{'main': ['BĐ-25'], 'plus': ['Quân đội', 'Tốn kém', 'biển Đông', 'Hình thức', 'Thiệt hại', 'Tụ tập', 'Đảo chính', 'Chiến tranh', 'Biểu tình', 'Lãng phí', 'Khủng bố'], 'minus': []}
+{'main': ['BĐ-25'], 'plus': ['Diễn tập', 'Khánh Hòa', 'Niêm Yết', 'Đá Cao', 'Núi Chụt', 'Cam Ranh', 'Bãi Thông', 'thao trường', 'trường bắn', 'TB5', 'bộ quốc phòng'], 'minus': []}
+{'main': ['BĐ-25'], 'plus': ['cục tác chiến', 'bộ tổng tham mưu', 'quân chủng', 'hải quân', 'phòng không', 'không quân', 'biên phòng', 'cảnh sát biển'], 'minus': []}
+{'main': ['BĐ-25'], 'plus': ['BTL 86', 'tác chiến không gian mạng', 'tác chiến điện tử', 'TCĐT', 'công binh', 'hóa học', 'thông tin', 'tham mưu', 'chính trị'], 'minus': []}
+{'main': ['BĐ-25'], 'plus': ['hậu cần', 'kỹ thuật', 'tài chính', 'ngân sách', 'lư 189', 'lư 954', 'e196', 'vùng 1', 'vùng 2', 'vùng 3', 'vùng 4', 'vùng 5', 'lư 126', 'f370', 'f367'], 'minus': []}
+{'main': ['BĐ-25'], 'plus': ['trung đoàn', 'sư đoàn', 'lữ đoàn', 'trung tâm 386', 'trung tâm huấn luyện', 'vũ khí', 'trang bị', 'máy bay', 'Su-30', 'Su-22', 'Mi-15'], 'minus': []}
+{'main': ['BĐ-25'], 'plus': ['Ka-28', 'tàu ngầm', 'Kilo', 'Gepard', 'tên lửa', 'S125-VT', 'S125-2TM', 'S300 PMU1', 'Spyder', 'ACULA', 'VCM', 'tai nạn', 'bị thương', 'thiệt mạng'], 'minus': []}
+{'main': ['BĐ-25'], 'plus': ['tử vong', 'qua đời', 'hy sinh', 'cháy', 'nổ', 'Trung Quốc', 'thăm dò', 'UAV'], 'minus': []}
+{'main': ['BD25'], 'plus': ['Kế hoạch công tác quân sự', 'quốc phòng 2025', 'khung tập', 'Sẵn sàng chiến đấu', 'Sai lầm', 'Phản đối', 'Thất bại'], 'minus': []}
+{'main': ['BD25'], 'plus': ['Quân đội', 'Tốn kém', 'biển Đông', 'Hình thức', 'Thiệt hại', 'Tụ tập', 'Đảo chính', 'Chiến tranh', 'Biểu tình', 'Lãng phí', 'Khủng bố'], 'minus': []}
+{'main': ['BD25'], 'plus': ['Diễn tập', 'Khánh Hòa', 'Niêm Yết', 'Đá Cao', 'Núi Chụt', 'Cam Ranh', 'Bãi Thông', 'thao trường', 'trường bắn', 'TB5', 'bộ quốc phòng'], 'minus': []}
+{'main': ['BD25'], 'plus': ['cục tác chiến', 'bộ tổng tham mưu', 'quân chủng', 'hải quân', 'phòng không', 'không quân', 'biên phòng', 'cảnh sát biển'], 'minus': []}
+{'main': ['BD25'], 'plus': ['BTL 86', 'tác chiến không gian mạng', 'tác chiến điện tử', 'TCĐT', 'công binh', 'hóa học', 'thông tin', 'tham mưu', 'chính trị'], 'minus': []}
+{'main': ['BD25'], 'plus': ['hậu cần', 'kỹ thuật', 'tài chính', 'ngân sách', 'lư 189', 'lư 954', 'e196', 'vùng 1', 'vùng 2', 'vùng 3', 'vùng 4', 'vùng 5', 'lư 126', 'f370', 'f367'], 'minus': []}
+{'main': ['BD25'], 'plus': ['trung đoàn', 'sư đoàn', 'lữ đoàn', 'trung tâm 386', 'trung tâm huấn luyện', 'vũ khí', 'trang bị', 'máy bay', 'Su-30', 'Su-22', 'Mi-15'], 'minus': []}
+{'main': ['BD25'], 'plus': ['Ka-28', 'tàu ngầm', 'Kilo', 'Gepard', 'tên lửa', 'S125-VT', 'S125-2TM', 'S300 PMU1', 'Spyder', 'ACULA', 'VCM', 'tai nạn', 'bị thương', 'thiệt mạng'], 'minus': []}
+{'main': ['BD25'], 'plus': ['tử vong', 'qua đời', 'hy sinh', 'cháy', 'nổ', 'Trung Quốc', 'thăm dò', 'UAV'], 'minus': []}
+{'main': ['BĐ25'], 'plus': ['Kế hoạch công tác quân sự', 'quốc phòng 2025', 'khung tập', 'Sẵn sàng chiến đấu', 'Sai lầm', 'Phản đối', 'Thất bại'], 'minus': []}
+{'main': ['BĐ25'], 'plus': ['Quân đội', 'Tốn kém', 'biển Đông', 'Hình thức', 'Thiệt hại', 'Tụ tập', 'Đảo chính', 'Chiến tranh', 'Biểu tình', 'Lãng phí', 'Khủng bố'], 'minus': []}
+{'main': ['BĐ25'], 'plus': ['Diễn tập', 'Khánh Hòa', 'Niêm Yết', 'Đá Cao', 'Núi Chụt', 'Cam Ranh', 'Bãi Thông', 'thao trường', 'trường bắn', 'TB5', 'bộ quốc phòng'], 'minus': []}
+{'main': ['BĐ25'], 'plus': ['cục tác chiến', 'bộ tổng tham mưu', 'quân chủng', 'hải quân', 'phòng không', 'không quân', 'biên phòng', 'cảnh sát biển'], 'minus': []}
+{'main': ['BĐ25'], 'plus': ['BTL 86', 'tác chiến không gian mạng', 'tác chiến điện tử', 'TCĐT', 'công binh', 'hóa học', 'thông tin', 'tham mưu', 'chính trị'], 'minus': []}
+{'main': ['BĐ25'], 'plus': ['hậu cần', 'kỹ thuật', 'tài chính', 'ngân sách', 'lư 189', 'lư 954', 'e196', 'vùng 1', 'vùng 2', 'vùng 3', 'vùng 4', 'vùng 5', 'lư 126', 'f370', 'f367'], 'minus': []}
+{'main': ['BĐ25'], 'plus': ['trung đoàn', 'sư đoàn', 'lữ đoàn', 'trung tâm 386', 'trung tâm huấn luyện', 'vũ khí', 'trang bị', 'máy bay', 'Su-30', 'Su-22', 'Mi-15'], 'minus': []}
+{'main': ['BĐ25'], 'plus': ['Ka-28', 'tàu ngầm', 'Kilo', 'Gepard', 'tên lửa', 'S125-VT', 'S125-2TM', 'S300 PMU1', 'Spyder', 'ACULA', 'VCM', 'tai nạn', 'bị thương', 'thiệt mạng'], 'minus': []}
+{'main': ['BĐ25'], 'plus': ['tử vong', 'qua đời', 'hy sinh', 'cháy', 'nổ', 'Trung Quốc', 'thăm dò', 'UAV'], 'minus': []}
+{'main': ['Diễn tập', ' bảo vệ', ' biển đảo'], 'plus': ['Kế hoạch công tác quân sự', 'quốc phòng 2025', 'khung tập', 'Sẵn sàng chiến đấu', 'Sai lầm'], 'minus': []}
+{'main': ['Diễn tập', ' bảo vệ', ' biển đảo'], 'plus': ['Phản đối', 'Thất bại', 'Quân đội', 'Tốn kém', 'biển Đông', 'Hình thức', 'Thiệt hại', 'Tụ tập', 'Đảo chính'], 'minus': []}
+{'main': ['Diễn tập', ' bảo vệ', ' biển đảo'], 'plus': ['Chiến tranh', 'Biểu tình', 'Lãng phí', 'Khủng bố', 'Diễn tập', 'Khánh Hòa', 'Niêm Yết', 'Đá Cao'], 'minus': []}
+{'main': ['Diễn tập', ' bảo vệ', ' biển đảo'], 'plus': ['Núi Chụt', 'Cam Ranh', 'Bãi Thông', 'thao trường', 'trường bắn', 'TB5', 'bộ quốc phòng'], 'minus': []}
+{'main': ['Diễn tập', ' bảo vệ', ' biển đảo'], 'plus': ['cục tác chiến', 'bộ tổng tham mưu', 'quân chủng', 'hải quân', 'phòng không', 'không quân'], 'minus': []}
+{'main': ['Diễn tập', ' bảo vệ', ' biển đảo'], 'plus': ['biên phòng', 'cảnh sát biển', 'BTL 86', 'tác chiến không gian mạng', 'tác chiến điện tử'], 'minus': []}
+{'main': ['Diễn tập', ' bảo vệ', ' biển đảo'], 'plus': ['TCĐT', 'công binh', 'hóa học', 'thông tin', 'tham mưu', 'chính trị', 'hậu cần', 'kỹ thuật', 'tài chính'], 'minus': []}
+{'main': ['Diễn tập', ' bảo vệ', ' biển đảo'], 'plus': ['ngân sách', 'lư 189', 'lư 954', 'e196', 'vùng 1', 'vùng 2', 'vùng 3', 'vùng 4', 'vùng 5', 'lư 126', 'f370', 'f367'], 'minus': []}
+{'main': ['Diễn tập', ' bảo vệ', ' biển đảo'], 'plus': ['trung đoàn', 'sư đoàn', 'lữ đoàn', 'trung tâm 386', 'trung tâm huấn luyện', 'vũ khí', 'trang bị'], 'minus': []}
+{'main': ['Diễn tập', ' bảo vệ', ' biển đảo'], 'plus': ['máy bay', 'Su-30', 'Su-22', 'Mi-15', 'Ka-28', 'tàu ngầm', 'Kilo', 'Gepard', 'tên lửa', 'S125-VT', 'S125-2TM'], 'minus': []}
+{'main': ['Diễn tập', ' bảo vệ', ' biển đảo'], 'plus': ['S300 PMU1', 'Spyder', 'ACULA', 'VCM', 'tai nạn', 'bị thương', 'thiệt mạng', 'tử vong', 'qua đời', 'hy sinh', 'cháy'], 'minus': []}
+{'main': ['Diễn tập', ' bảo vệ', ' biển đảo'], 'plus': ['nổ', 'Trung Quốc', 'thăm dò', 'UAV'], 'minus': []}
+{'main': ['Diễn tập', ' không quân'], 'plus': ['Kế hoạch công tác quân sự', 'quốc phòng 2025', 'khung tập', 'Sẵn sàng chiến đấu', 'Sai lầm'], 'minus': []}
+{'main': ['Diễn tập', ' không quân'], 'plus': ['Phản đối', 'Thất bại', 'Quân đội', 'Tốn kém', 'biển Đông', 'Hình thức', 'Thiệt hại', 'Tụ tập', 'Đảo chính'], 'minus': []}
+{'main': ['Diễn tập', ' không quân'], 'plus': ['Chiến tranh', 'Biểu tình', 'Lãng phí', 'Khủng bố', 'Diễn tập', 'Khánh Hòa', 'Niêm Yết', 'Đá Cao', 'Núi Chụt'], 'minus': []}
+{'main': ['Diễn tập', ' không quân'], 'plus': ['Cam Ranh', 'Bãi Thông', 'thao trường', 'trường bắn', 'TB5', 'bộ quốc phòng', 'cục tác chiến'], 'minus': []}
+{'main': ['Diễn tập', ' không quân'], 'plus': ['bộ tổng tham mưu', 'quân chủng', 'hải quân', 'phòng không', 'không quân', 'biên phòng', 'cảnh sát biển'], 'minus': []}
+{'main': ['Diễn tập', ' không quân'], 'plus': ['BTL 86', 'tác chiến không gian mạng', 'tác chiến điện tử', 'TCĐT', 'công binh', 'hóa học', 'thông tin'], 'minus': []}
+{'main': ['Diễn tập', ' không quân'], 'plus': ['tham mưu', 'chính trị', 'hậu cần', 'kỹ thuật', 'tài chính', 'ngân sách', 'lư 189', 'lư 954', 'e196', 'vùng 1', 'vùng 2'], 'minus': []}
+{'main': ['Diễn tập', ' không quân'], 'plus': ['vùng 3', 'vùng 4', 'vùng 5', 'lư 126', 'f370', 'f367', 'trung đoàn', 'sư đoàn', 'lữ đoàn', 'trung tâm 386'], 'minus': []}
+{'main': ['Diễn tập', ' không quân'], 'plus': ['trung tâm huấn luyện', 'vũ khí', 'trang bị', 'máy bay', 'Su-30', 'Su-22', 'Mi-15', 'Ka-28', 'tàu ngầm', 'Kilo', 'Gepard'], 'minus': []}
+{'main': ['Diễn tập', ' không quân'], 'plus': ['tên lửa', 'S125-VT', 'S125-2TM', 'S300 PMU1', 'Spyder', 'ACULA', 'VCM', 'tai nạn', 'bị thương', 'thiệt mạng', 'tử vong'], 'minus': []}
+{'main': ['Diễn tập', ' không quân'], 'plus': ['qua đời', 'hy sinh', 'cháy', 'nổ', 'Trung Quốc', 'thăm dò', 'UAV'], 'minus': []}
+{'main': ['Diễn tập', ' hải quân'], 'plus': ['Kế hoạch công tác quân sự', 'quốc phòng 2025', 'khung tập', 'Sẵn sàng chiến đấu', 'Sai lầm', 'Phản đối'], 'minus': []}
+{'main': ['Diễn tập', ' hải quân'], 'plus': ['Thất bại', 'Quân đội', 'Tốn kém', 'biển Đông', 'Hình thức', 'Thiệt hại', 'Tụ tập', 'Đảo chính', 'Chiến tranh'], 'minus': []}
+{'main': ['Diễn tập', ' hải quân'], 'plus': ['Biểu tình', 'Lãng phí', 'Khủng bố', 'Diễn tập', 'Khánh Hòa', 'Niêm Yết', 'Đá Cao', 'Núi Chụt', 'Cam Ranh', 'Bãi Thông'], 'minus': []}
+{'main': ['Diễn tập', ' hải quân'], 'plus': ['thao trường', 'trường bắn', 'TB5', 'bộ quốc phòng', 'cục tác chiến', 'bộ tổng tham mưu', 'quân chủng'], 'minus': []}
+{'main': ['Diễn tập', ' hải quân'], 'plus': ['hải quân', 'phòng không', 'không quân', 'biên phòng', 'cảnh sát biển', 'BTL 86'], 'minus': []}
+{'main': ['Diễn tập', ' hải quân'], 'plus': ['tác chiến không gian mạng', 'tác chiến điện tử', 'TCĐT', 'công binh', 'hóa học', 'thông tin', 'tham mưu'], 'minus': []}
+{'main': ['Diễn tập', ' hải quân'], 'plus': ['chính trị', 'hậu cần', 'kỹ thuật', 'tài chính', 'ngân sách', 'lư 189', 'lư 954', 'e196', 'vùng 1', 'vùng 2', 'vùng 3', 'vùng 4'], 'minus': []}
+{'main': ['Diễn tập', ' hải quân'], 'plus': ['vùng 5', 'lư 126', 'f370', 'f367', 'trung đoàn', 'sư đoàn', 'lữ đoàn', 'trung tâm 386', 'trung tâm huấn luyện'], 'minus': []}
+{'main': ['Diễn tập', ' hải quân'], 'plus': ['vũ khí', 'trang bị', 'máy bay', 'Su-30', 'Su-22', 'Mi-15', 'Ka-28', 'tàu ngầm', 'Kilo', 'Gepard', 'tên lửa', 'S125-VT', 'S125-2TM'], 'minus': []}
+{'main': ['Diễn tập', ' hải quân'], 'plus': ['S300 PMU1', 'Spyder', 'ACULA', 'VCM', 'tai nạn', 'bị thương', 'thiệt mạng', 'tử vong', 'qua đời', 'hy sinh', 'cháy', 'nổ'], 'minus': []}
+{'main': ['Diễn tập', ' hải quân'], 'plus': ['Trung Quốc', 'thăm dò', 'UAV'], 'minus': []}

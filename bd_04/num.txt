@@ -1,0 +1,52 @@
+{'main': ['Nha Trang'], 'plus': ['sai phạm', 'tham nhũng', 'cửa quyền', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'cảnh cáo', 'ăn chặn', 'cách chức', 'cướp đất', 'đàn áp'], 'minus': []}
+{'main': ['Nha Trang'], 'plus': ['xây dựng trái phép', 'lấn chiếm', 'cướp tiền', 'ô nhiễm', 'khiển trách', 'yêu cầu chính quyền', 'vượt biên', 'bạo loạn'], 'minus': []}
+{'main': ['Nha Trang'], 'plus': ['bao che', 'phản ánh', 'hoạt động trái phép', 'bức xúc', 'xung đột', 'khiếu kiện', 'bất ổn', 'diễn tập', 'chiếm đất', 'biểu tình'], 'minus': []}
+{'main': ['Nha Trang'], 'plus': ['xâm nhập trái phép', 'bắt giữ', 'chiếm dụng đất', 'phản đối', 'vi phạm nhân quyền', 'băng rôn', 'cưỡng chế', 'kêu cứu'], 'minus': []}
+{'main': ['Nha Trang'], 'plus': ['tự do tôn giáo', 'tụ tập', 'tập trung', 'tù nhân lương tâm', 'dân tộc thiểu số', 'TNLT', 'sinh hoạt tôn giáo', 'bức hại'], 'minus': []}
+{'main': ['Cam Ranh'], 'plus': ['sai phạm', 'tham nhũng', 'cửa quyền', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'cảnh cáo', 'ăn chặn', 'cách chức', 'cướp đất', 'đàn áp'], 'minus': []}
+{'main': ['Cam Ranh'], 'plus': ['xây dựng trái phép', 'lấn chiếm', 'cướp tiền', 'ô nhiễm', 'khiển trách', 'yêu cầu chính quyền', 'vượt biên', 'bạo loạn'], 'minus': []}
+{'main': ['Cam Ranh'], 'plus': ['bao che', 'phản ánh', 'hoạt động trái phép', 'bức xúc', 'xung đột', 'khiếu kiện', 'bất ổn', 'diễn tập', 'chiếm đất', 'biểu tình'], 'minus': []}
+{'main': ['Cam Ranh'], 'plus': ['xâm nhập trái phép', 'bắt giữ', 'chiếm dụng đất', 'phản đối', 'vi phạm nhân quyền', 'băng rôn', 'cưỡng chế', 'kêu cứu'], 'minus': []}
+{'main': ['Cam Ranh'], 'plus': ['tự do tôn giáo', 'tụ tập', 'tập trung', 'tù nhân lương tâm', 'dân tộc thiểu số', 'TNLT', 'sinh hoạt tôn giáo', 'bức hại'], 'minus': []}
+{'main': ['Ninh Hòa'], 'plus': ['sai phạm', 'tham nhũng', 'cửa quyền', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'cảnh cáo', 'ăn chặn', 'cách chức', 'cướp đất', 'đàn áp'], 'minus': []}
+{'main': ['Ninh Hòa'], 'plus': ['xây dựng trái phép', 'lấn chiếm', 'cướp tiền', 'ô nhiễm', 'khiển trách', 'yêu cầu chính quyền', 'vượt biên', 'bạo loạn'], 'minus': []}
+{'main': ['Ninh Hòa'], 'plus': ['bao che', 'phản ánh', 'hoạt động trái phép', 'bức xúc', 'xung đột', 'khiếu kiện', 'bất ổn', 'diễn tập', 'chiếm đất', 'biểu tình'], 'minus': []}
+{'main': ['Ninh Hòa'], 'plus': ['xâm nhập trái phép', 'bắt giữ', 'chiếm dụng đất', 'phản đối', 'vi phạm nhân quyền', 'băng rôn', 'cưỡng chế', 'kêu cứu'], 'minus': []}
+{'main': ['Ninh Hòa'], 'plus': ['tự do tôn giáo', 'tụ tập', 'tập trung', 'tù nhân lương tâm', 'dân tộc thiểu số', 'TNLT', 'sinh hoạt tôn giáo', 'bức hại'], 'minus': []}
+{'main': ['Vạn Ninh'], 'plus': ['sai phạm', 'tham nhũng', 'cửa quyền', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'cảnh cáo', 'ăn chặn', 'cách chức', 'cướp đất', 'đàn áp'], 'minus': []}
+{'main': ['Vạn Ninh'], 'plus': ['xây dựng trái phép', 'lấn chiếm', 'cướp tiền', 'ô nhiễm', 'khiển trách', 'yêu cầu chính quyền', 'vượt biên', 'bạo loạn'], 'minus': []}
+{'main': ['Vạn Ninh'], 'plus': ['bao che', 'phản ánh', 'hoạt động trái phép', 'bức xúc', 'xung đột', 'khiếu kiện', 'bất ổn', 'diễn tập', 'chiếm đất', 'biểu tình'], 'minus': []}
+{'main': ['Vạn Ninh'], 'plus': ['xâm nhập trái phép', 'bắt giữ', 'chiếm dụng đất', 'phản đối', 'vi phạm nhân quyền', 'băng rôn', 'cưỡng chế', 'kêu cứu'], 'minus': []}
+{'main': ['Vạn Ninh'], 'plus': ['tự do tôn giáo', 'tụ tập', 'tập trung', 'tù nhân lương tâm', 'dân tộc thiểu số', 'TNLT', 'sinh hoạt tôn giáo', 'bức hại'], 'minus': []}
+{'main': ['Diên Khánh'], 'plus': ['sai phạm', 'tham nhũng', 'cửa quyền', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'cảnh cáo', 'ăn chặn', 'cách chức', 'cướp đất', 'đàn áp'], 'minus': []}
+{'main': ['Diên Khánh'], 'plus': ['xây dựng trái phép', 'lấn chiếm', 'cướp tiền', 'ô nhiễm', 'khiển trách', 'yêu cầu chính quyền', 'vượt biên', 'bạo loạn'], 'minus': []}
+{'main': ['Diên Khánh'], 'plus': ['bao che', 'phản ánh', 'hoạt động trái phép', 'bức xúc', 'xung đột', 'khiếu kiện', 'bất ổn', 'diễn tập', 'chiếm đất'], 'minus': []}
+{'main': ['Diên Khánh'], 'plus': ['biểu tình', 'xâm nhập trái phép', 'bắt giữ', 'chiếm dụng đất', 'phản đối', 'vi phạm nhân quyền', 'băng rôn'], 'minus': []}
+{'main': ['Diên Khánh'], 'plus': ['cưỡng chế', 'kêu cứu', 'tự do tôn giáo', 'tụ tập', 'tập trung', 'tù nhân lương tâm', 'dân tộc thiểu số', 'TNLT'], 'minus': []}
+{'main': ['Diên Khánh'], 'plus': ['sinh hoạt tôn giáo', 'bức hại'], 'minus': []}
+{'main': ['Khánh Vĩnh'], 'plus': ['sai phạm', 'tham nhũng', 'cửa quyền', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'cảnh cáo', 'ăn chặn', 'cách chức', 'cướp đất', 'đàn áp'], 'minus': []}
+{'main': ['Khánh Vĩnh'], 'plus': ['xây dựng trái phép', 'lấn chiếm', 'cướp tiền', 'ô nhiễm', 'khiển trách', 'yêu cầu chính quyền', 'vượt biên', 'bạo loạn'], 'minus': []}
+{'main': ['Khánh Vĩnh'], 'plus': ['bao che', 'phản ánh', 'hoạt động trái phép', 'bức xúc', 'xung đột', 'khiếu kiện', 'bất ổn', 'diễn tập', 'chiếm đất'], 'minus': []}
+{'main': ['Khánh Vĩnh'], 'plus': ['biểu tình', 'xâm nhập trái phép', 'bắt giữ', 'chiếm dụng đất', 'phản đối', 'vi phạm nhân quyền', 'băng rôn'], 'minus': []}
+{'main': ['Khánh Vĩnh'], 'plus': ['cưỡng chế', 'kêu cứu', 'tự do tôn giáo', 'tụ tập', 'tập trung', 'tù nhân lương tâm', 'dân tộc thiểu số', 'TNLT'], 'minus': []}
+{'main': ['Khánh Vĩnh'], 'plus': ['sinh hoạt tôn giáo', 'bức hại'], 'minus': []}
+{'main': ['Khánh Sơn'], 'plus': ['sai phạm', 'tham nhũng', 'cửa quyền', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'cảnh cáo', 'ăn chặn', 'cách chức', 'cướp đất', 'đàn áp'], 'minus': []}
+{'main': ['Khánh Sơn'], 'plus': ['xây dựng trái phép', 'lấn chiếm', 'cướp tiền', 'ô nhiễm', 'khiển trách', 'yêu cầu chính quyền', 'vượt biên', 'bạo loạn'], 'minus': []}
+{'main': ['Khánh Sơn'], 'plus': ['bao che', 'phản ánh', 'hoạt động trái phép', 'bức xúc', 'xung đột', 'khiếu kiện', 'bất ổn', 'diễn tập', 'chiếm đất', 'biểu tình'], 'minus': []}
+{'main': ['Khánh Sơn'], 'plus': ['xâm nhập trái phép', 'bắt giữ', 'chiếm dụng đất', 'phản đối', 'vi phạm nhân quyền', 'băng rôn', 'cưỡng chế', 'kêu cứu'], 'minus': []}
+{'main': ['Khánh Sơn'], 'plus': ['tự do tôn giáo', 'tụ tập', 'tập trung', 'tù nhân lương tâm', 'dân tộc thiểu số', 'TNLT', 'sinh hoạt tôn giáo', 'bức hại'], 'minus': []}
+{'main': ['Cam Lâm'], 'plus': ['sai phạm', 'tham nhũng', 'cửa quyền', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'cảnh cáo', 'ăn chặn', 'cách chức', 'cướp đất', 'đàn áp'], 'minus': []}
+{'main': ['Cam Lâm'], 'plus': ['xây dựng trái phép', 'lấn chiếm', 'cướp tiền', 'ô nhiễm', 'khiển trách', 'yêu cầu chính quyền', 'vượt biên', 'bạo loạn'], 'minus': []}
+{'main': ['Cam Lâm'], 'plus': ['bao che', 'phản ánh', 'hoạt động trái phép', 'bức xúc', 'xung đột', 'khiếu kiện', 'bất ổn', 'diễn tập', 'chiếm đất', 'biểu tình'], 'minus': []}
+{'main': ['Cam Lâm'], 'plus': ['xâm nhập trái phép', 'bắt giữ', 'chiếm dụng đất', 'phản đối', 'vi phạm nhân quyền', 'băng rôn', 'cưỡng chế', 'kêu cứu'], 'minus': []}
+{'main': ['Cam Lâm'], 'plus': ['tự do tôn giáo', 'tụ tập', 'tập trung', 'tù nhân lương tâm', 'dân tộc thiểu số', 'TNLT', 'sinh hoạt tôn giáo', 'bức hại'], 'minus': []}
+{'main': ['Trường Sa'], 'plus': ['sai phạm', 'tham nhũng', 'cửa quyền', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'cảnh cáo', 'ăn chặn', 'cách chức', 'cướp đất', 'đàn áp'], 'minus': []}
+{'main': ['Trường Sa'], 'plus': ['xây dựng trái phép', 'lấn chiếm', 'cướp tiền', 'ô nhiễm', 'khiển trách', 'yêu cầu chính quyền', 'vượt biên', 'bạo loạn'], 'minus': []}
+{'main': ['Trường Sa'], 'plus': ['bao che', 'phản ánh', 'hoạt động trái phép', 'bức xúc', 'xung đột', 'khiếu kiện', 'bất ổn', 'diễn tập', 'chiếm đất', 'biểu tình'], 'minus': []}
+{'main': ['Trường Sa'], 'plus': ['xâm nhập trái phép', 'bắt giữ', 'chiếm dụng đất', 'phản đối', 'vi phạm nhân quyền', 'băng rôn', 'cưỡng chế', 'kêu cứu'], 'minus': []}
+{'main': ['Trường Sa'], 'plus': ['tự do tôn giáo', 'tụ tập', 'tập trung', 'tù nhân lương tâm', 'dân tộc thiểu số', 'TNLT', 'sinh hoạt tôn giáo', 'bức hại'], 'minus': []}
+{'main': ['Khánh Hòa'], 'plus': ['sai phạm', 'tham nhũng', 'cửa quyền', 'bãi nhiệm', 'vi phạm', 'kỷ luật', 'cảnh cáo', 'ăn chặn', 'cách chức', 'cướp đất', 'đàn áp'], 'minus': []}
+{'main': ['Khánh Hòa'], 'plus': ['xây dựng trái phép', 'lấn chiếm', 'cướp tiền', 'ô nhiễm', 'khiển trách', 'yêu cầu chính quyền', 'vượt biên', 'bạo loạn'], 'minus': []}
+{'main': ['Khánh Hòa'], 'plus': ['bao che', 'phản ánh', 'hoạt động trái phép', 'bức xúc', 'xung đột', 'khiếu kiện', 'bất ổn', 'diễn tập', 'chiếm đất', 'biểu tình'], 'minus': []}
+{'main': ['Khánh Hòa'], 'plus': ['xâm nhập trái phép', 'bắt giữ', 'chiếm dụng đất', 'phản đối', 'vi phạm nhân quyền', 'băng rôn', 'cưỡng chế', 'kêu cứu'], 'minus': []}
+{'main': ['Khánh Hòa'], 'plus': ['tự do tôn giáo', 'tụ tập', 'tập trung', 'tù nhân lương tâm', 'dân tộc thiểu số', 'TNLT', 'sinh hoạt tôn giáo', 'bức hại'], 'minus': []}

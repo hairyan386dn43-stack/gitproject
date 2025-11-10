@@ -1,0 +1,134 @@
+{'main': ['BĐ-25'], 'plus': ['Nguyễn Tân Cương', 'Tổng Tham mưu trưởng Quân đội Nhân dân Việt Nam', 'TTMT QĐNDVN', 'TTMT', 'Huỳnh Chiến Thắng'], 'minus': []}
+{'main': ['BĐ-25'], 'plus': ['Phó Tổng Tham mưu trưởng Quân đội Nhân dân Việt Nam', 'PTTMT QĐNDVN', 'PTTMT', 'Huỳnh Chiến Thắng'], 'minus': []}
+{'main': ['BĐ-25'], 'plus': ['Nguyễn Văn Nghĩa', 'Nguyễn Trọng Bình', 'Phạm Trường Sơn', 'Nguyễn Huy Cảnh', 'Cục trưởng Cục Tác chiến', 'thăm'], 'minus': []}
+{'main': ['BĐ-25'], 'plus': ['kiểm tra', 'chỉ đạo', 'động viên', 'Hoàng Minh Sơn', 'Nguyễn Quốc Duẩn', 'Phạm Ngọc Vũ', 'Nguyễn Văn Thuỷ'], 'minus': []}
+{'main': ['BĐ-25'], 'plus': ['Hoàng Ngọc Thanh', 'Nguyễn Văn Hiền', 'Trần Ngọc Quyến', 'Vũ Hồng Sơn', 'Bùi Thiên Thau', 'Phạm Văn Tính'], 'minus': []}
+{'main': ['BĐ-25'], 'plus': ['Phạm Văn Hoạt', 'Phạm Tuấn Anh', 'Bùi Đức Hiền', 'Bùi Tố Việt', 'Thái Đại Ngọc', 'Trịnh Đình Thạch', 'Lê Ngọc Hải'], 'minus': []}
+{'main': ['BĐ-25'], 'plus': ['Lương Đình Chung', 'Hứa Văn Tưởng', 'Cao Phi Hùng', 'Nguyễn Quốc Hương', 'Lương Đình Chung', 'Trần Thanh Nghiêm'], 'minus': []}
+{'main': ['BĐ-25'], 'plus': ['Nguyễn An Phong', 'Phạm Hoài Nam', 'Nguyễn Văn Bách', 'Phạm Như Xuân', 'Phan Tuấn Hùng', 'Hoàng Hồng Hà'], 'minus': []}
+{'main': ['BĐ-25'], 'plus': ['Nguyễn Đình Hùng', 'Đỗ Văn Yên', 'Lê Thái Công', 'Nguyễn Anh Tuấn', 'Phạm Anh Tuấn', 'Bùi Xuân Bình', 'Trần Văn Vương'], 'minus': []}
+{'main': ['BĐ-25'], 'plus': ['Ngyễn Xuân Quân', 'Hàn Anh Truyền', 'Bùi Thiên Thau', 'Hoàng Hữu Chiến', 'Nguyễn Đức Mạnh', 'Lê Văn Phúc'], 'minus': []}
+{'main': ['BĐ-25'], 'plus': ['Nguyễn Văn Thiện', 'Nguyễn Hoài Phương', 'Phùng Quốc Tuấn', 'Lê Quang Đạo', 'Bùi Quốc Oai', 'Lê Đình Cường'], 'minus': []}
+{'main': ['BĐ-25'], 'plus': ['Vũ Trung Kiên', 'Đàm Xuân Tuấn', 'Trần Văn Xuân', 'Vũ Hữu Hanh', 'Nguyễn Minh Thắng', 'Nguyễn Tiền Giang'], 'minus': []}
+{'main': ['BĐ-25'], 'plus': ['Nguyễn Tùng Hưng', 'Vũ Quốc Tiến', 'Phạm Quốc Hóa', 'Nguyễn Long Biên', 'Trần Hoài Sơn', 'Trần Khôi Nguyên'], 'minus': []}
+{'main': ['BĐ-25'], 'plus': ['Lê Quang Hiển', 'Trần Trung Hoà', 'Đinh Ngọc Tường', 'Nguyễn Hồng Giang', 'Hà Huy Khánh', 'Khổng Mạnh Hưng', 'Hà Văn Cử'], 'minus': []}
+{'main': ['BĐ-25'], 'plus': ['Trịnh Thành Đồng', 'Nguyễn Đình Hiền', 'Phạm Xuân Hưng', 'Phan Văn Giang', 'Trịnh Văn Quyết', 'Lê Quang Minh'], 'minus': []}
+{'main': ['BĐ-25'], 'plus': ['Võ Minh Lương', 'Hoàng Xuân Chiến', 'Lê Huy Vịnh', 'Vũ Hải Sản', 'Phạm Hoài Nam', 'Phạm Ngọc Hùng', 'Trần Công Chính'], 'minus': []}
+{'main': ['BĐ-25'], 'plus': ['Trần Duy Giang', 'Đỗ Văn Thiện', 'Trần Minh Đức', 'Trần Duy Hưng', 'Hồ Quang Tuấn', 'Nguyễn Mạnh Hùng', 'Khổng Văn Minh'], 'minus': []}
+{'main': ['BĐ-25'], 'plus': ['Nguyễn Mạnh Thắng', 'Trần Ngọc Anh', 'Ngô Thị Lệ', 'Nguyễn Văn Đức', 'Đỗ Thanh Phong', 'Nguyễn Xuân Thủy', 'Lê Văn Đãng'], 'minus': []}
+{'main': ['BĐ-25'], 'plus': ['Trần Văn Xô', 'Lưu Quang Vụ', 'Phạm Văn Hoạt', 'Phạm Xuân Diệu', 'Thái Văn Minh', 'Trần Đăng Thành', 'Bùi Hồng Quang'], 'minus': []}
+{'main': ['BĐ-25'], 'plus': ['Tạ Quang Thảo', 'Vũ Việt Hùng', 'tư lệnh', 'phó tư lệnh', 'cục trưởng', 'cục phó', 'chính ủy'], 'minus': []}
+{'main': ['BD25'], 'plus': ['Nguyễn Tân Cương', 'Tổng Tham mưu trưởng Quân đội Nhân dân Việt Nam', 'TTMT QĐNDVN', 'TTMT', 'Huỳnh Chiến Thắng'], 'minus': []}
+{'main': ['BD25'], 'plus': ['Phó Tổng Tham mưu trưởng Quân đội Nhân dân Việt Nam', 'PTTMT QĐNDVN', 'PTTMT', 'Huỳnh Chiến Thắng'], 'minus': []}
+{'main': ['BD25'], 'plus': ['Nguyễn Văn Nghĩa', 'Nguyễn Trọng Bình', 'Phạm Trường Sơn', 'Nguyễn Huy Cảnh', 'Cục trưởng Cục Tác chiến', 'thăm'], 'minus': []}
+{'main': ['BD25'], 'plus': ['kiểm tra', 'chỉ đạo', 'động viên', 'Hoàng Minh Sơn', 'Nguyễn Quốc Duẩn', 'Phạm Ngọc Vũ', 'Nguyễn Văn Thuỷ'], 'minus': []}
+{'main': ['BD25'], 'plus': ['Hoàng Ngọc Thanh', 'Nguyễn Văn Hiền', 'Trần Ngọc Quyến', 'Vũ Hồng Sơn', 'Bùi Thiên Thau', 'Phạm Văn Tính'], 'minus': []}
+{'main': ['BD25'], 'plus': ['Phạm Văn Hoạt', 'Phạm Tuấn Anh', 'Bùi Đức Hiền', 'Bùi Tố Việt', 'Thái Đại Ngọc', 'Trịnh Đình Thạch', 'Lê Ngọc Hải'], 'minus': []}
+{'main': ['BD25'], 'plus': ['Lương Đình Chung', 'Hứa Văn Tưởng', 'Cao Phi Hùng', 'Nguyễn Quốc Hương', 'Lương Đình Chung', 'Trần Thanh Nghiêm'], 'minus': []}
+{'main': ['BD25'], 'plus': ['Nguyễn An Phong', 'Phạm Hoài Nam', 'Nguyễn Văn Bách', 'Phạm Như Xuân', 'Phan Tuấn Hùng', 'Hoàng Hồng Hà'], 'minus': []}
+{'main': ['BD25'], 'plus': ['Nguyễn Đình Hùng', 'Đỗ Văn Yên', 'Lê Thái Công', 'Nguyễn Anh Tuấn', 'Phạm Anh Tuấn', 'Bùi Xuân Bình', 'Trần Văn Vương'], 'minus': []}
+{'main': ['BD25'], 'plus': ['Ngyễn Xuân Quân', 'Hàn Anh Truyền', 'Bùi Thiên Thau', 'Hoàng Hữu Chiến', 'Nguyễn Đức Mạnh', 'Lê Văn Phúc'], 'minus': []}
+{'main': ['BD25'], 'plus': ['Nguyễn Văn Thiện', 'Nguyễn Hoài Phương', 'Phùng Quốc Tuấn', 'Lê Quang Đạo', 'Bùi Quốc Oai', 'Lê Đình Cường'], 'minus': []}
+{'main': ['BD25'], 'plus': ['Vũ Trung Kiên', 'Đàm Xuân Tuấn', 'Trần Văn Xuân', 'Vũ Hữu Hanh', 'Nguyễn Minh Thắng', 'Nguyễn Tiền Giang'], 'minus': []}
+{'main': ['BD25'], 'plus': ['Nguyễn Tùng Hưng', 'Vũ Quốc Tiến', 'Phạm Quốc Hóa', 'Nguyễn Long Biên', 'Trần Hoài Sơn', 'Trần Khôi Nguyên'], 'minus': []}
+{'main': ['BD25'], 'plus': ['Lê Quang Hiển', 'Trần Trung Hoà', 'Đinh Ngọc Tường', 'Nguyễn Hồng Giang', 'Hà Huy Khánh', 'Khổng Mạnh Hưng', 'Hà Văn Cử'], 'minus': []}
+{'main': ['BD25'], 'plus': ['Trịnh Thành Đồng', 'Nguyễn Đình Hiền', 'Phạm Xuân Hưng', 'Phan Văn Giang', 'Trịnh Văn Quyết', 'Lê Quang Minh'], 'minus': []}
+{'main': ['BD25'], 'plus': ['Võ Minh Lương', 'Hoàng Xuân Chiến', 'Lê Huy Vịnh', 'Vũ Hải Sản', 'Phạm Hoài Nam', 'Phạm Ngọc Hùng', 'Trần Công Chính'], 'minus': []}
+{'main': ['BD25'], 'plus': ['Trần Duy Giang', 'Đỗ Văn Thiện', 'Trần Minh Đức', 'Trần Duy Hưng', 'Hồ Quang Tuấn', 'Nguyễn Mạnh Hùng', 'Khổng Văn Minh'], 'minus': []}
+{'main': ['BD25'], 'plus': ['Nguyễn Mạnh Thắng', 'Trần Ngọc Anh', 'Ngô Thị Lệ', 'Nguyễn Văn Đức', 'Đỗ Thanh Phong', 'Nguyễn Xuân Thủy', 'Lê Văn Đãng'], 'minus': []}
+{'main': ['BD25'], 'plus': ['Trần Văn Xô', 'Lưu Quang Vụ', 'Phạm Văn Hoạt', 'Phạm Xuân Diệu', 'Thái Văn Minh', 'Trần Đăng Thành', 'Bùi Hồng Quang'], 'minus': []}
+{'main': ['BD25'], 'plus': ['Tạ Quang Thảo', 'Vũ Việt Hùng', 'tư lệnh', 'phó tư lệnh', 'cục trưởng', 'cục phó', 'chính ủy'], 'minus': []}
+{'main': ['BĐ25'], 'plus': ['Nguyễn Tân Cương', 'Tổng Tham mưu trưởng Quân đội Nhân dân Việt Nam', 'TTMT QĐNDVN', 'TTMT', 'Huỳnh Chiến Thắng'], 'minus': []}
+{'main': ['BĐ25'], 'plus': ['Phó Tổng Tham mưu trưởng Quân đội Nhân dân Việt Nam', 'PTTMT QĐNDVN', 'PTTMT', 'Huỳnh Chiến Thắng'], 'minus': []}
+{'main': ['BĐ25'], 'plus': ['Nguyễn Văn Nghĩa', 'Nguyễn Trọng Bình', 'Phạm Trường Sơn', 'Nguyễn Huy Cảnh', 'Cục trưởng Cục Tác chiến', 'thăm'], 'minus': []}
+{'main': ['BĐ25'], 'plus': ['kiểm tra', 'chỉ đạo', 'động viên', 'Hoàng Minh Sơn', 'Nguyễn Quốc Duẩn', 'Phạm Ngọc Vũ', 'Nguyễn Văn Thuỷ'], 'minus': []}
+{'main': ['BĐ25'], 'plus': ['Hoàng Ngọc Thanh', 'Nguyễn Văn Hiền', 'Trần Ngọc Quyến', 'Vũ Hồng Sơn', 'Bùi Thiên Thau', 'Phạm Văn Tính'], 'minus': []}
+{'main': ['BĐ25'], 'plus': ['Phạm Văn Hoạt', 'Phạm Tuấn Anh', 'Bùi Đức Hiền', 'Bùi Tố Việt', 'Thái Đại Ngọc', 'Trịnh Đình Thạch', 'Lê Ngọc Hải'], 'minus': []}
+{'main': ['BĐ25'], 'plus': ['Lương Đình Chung', 'Hứa Văn Tưởng', 'Cao Phi Hùng', 'Nguyễn Quốc Hương', 'Lương Đình Chung', 'Trần Thanh Nghiêm'], 'minus': []}
+{'main': ['BĐ25'], 'plus': ['Nguyễn An Phong', 'Phạm Hoài Nam', 'Nguyễn Văn Bách', 'Phạm Như Xuân', 'Phan Tuấn Hùng', 'Hoàng Hồng Hà'], 'minus': []}
+{'main': ['BĐ25'], 'plus': ['Nguyễn Đình Hùng', 'Đỗ Văn Yên', 'Lê Thái Công', 'Nguyễn Anh Tuấn', 'Phạm Anh Tuấn', 'Bùi Xuân Bình', 'Trần Văn Vương'], 'minus': []}
+{'main': ['BĐ25'], 'plus': ['Ngyễn Xuân Quân', 'Hàn Anh Truyền', 'Bùi Thiên Thau', 'Hoàng Hữu Chiến', 'Nguyễn Đức Mạnh', 'Lê Văn Phúc'], 'minus': []}
+{'main': ['BĐ25'], 'plus': ['Nguyễn Văn Thiện', 'Nguyễn Hoài Phương', 'Phùng Quốc Tuấn', 'Lê Quang Đạo', 'Bùi Quốc Oai', 'Lê Đình Cường'], 'minus': []}
+{'main': ['BĐ25'], 'plus': ['Vũ Trung Kiên', 'Đàm Xuân Tuấn', 'Trần Văn Xuân', 'Vũ Hữu Hanh', 'Nguyễn Minh Thắng', 'Nguyễn Tiền Giang'], 'minus': []}
+{'main': ['BĐ25'], 'plus': ['Nguyễn Tùng Hưng', 'Vũ Quốc Tiến', 'Phạm Quốc Hóa', 'Nguyễn Long Biên', 'Trần Hoài Sơn', 'Trần Khôi Nguyên'], 'minus': []}
+{'main': ['BĐ25'], 'plus': ['Lê Quang Hiển', 'Trần Trung Hoà', 'Đinh Ngọc Tường', 'Nguyễn Hồng Giang', 'Hà Huy Khánh', 'Khổng Mạnh Hưng', 'Hà Văn Cử'], 'minus': []}
+{'main': ['BĐ25'], 'plus': ['Trịnh Thành Đồng', 'Nguyễn Đình Hiền', 'Phạm Xuân Hưng', 'Phan Văn Giang', 'Trịnh Văn Quyết', 'Lê Quang Minh'], 'minus': []}
+{'main': ['BĐ25'], 'plus': ['Võ Minh Lương', 'Hoàng Xuân Chiến', 'Lê Huy Vịnh', 'Vũ Hải Sản', 'Phạm Hoài Nam', 'Phạm Ngọc Hùng', 'Trần Công Chính'], 'minus': []}
+{'main': ['BĐ25'], 'plus': ['Trần Duy Giang', 'Đỗ Văn Thiện', 'Trần Minh Đức', 'Trần Duy Hưng', 'Hồ Quang Tuấn', 'Nguyễn Mạnh Hùng', 'Khổng Văn Minh'], 'minus': []}
+{'main': ['BĐ25'], 'plus': ['Nguyễn Mạnh Thắng', 'Trần Ngọc Anh', 'Ngô Thị Lệ', 'Nguyễn Văn Đức', 'Đỗ Thanh Phong', 'Nguyễn Xuân Thủy', 'Lê Văn Đãng'], 'minus': []}
+{'main': ['BĐ25'], 'plus': ['Trần Văn Xô', 'Lưu Quang Vụ', 'Phạm Văn Hoạt', 'Phạm Xuân Diệu', 'Thái Văn Minh', 'Trần Đăng Thành', 'Bùi Hồng Quang'], 'minus': []}
+{'main': ['BĐ25'], 'plus': ['Tạ Quang Thảo', 'Vũ Việt Hùng', 'tư lệnh', 'phó tư lệnh', 'cục trưởng', 'cục phó', 'chính ủy'], 'minus': []}
+{'main': ['Diễn tập', 'bảo vệ', 'biển đảo'], 'plus': ['Nguyễn Tân Cương', 'Tổng Tham mưu trưởng Quân đội Nhân dân Việt Nam', 'TTMT QĐNDVN'], 'minus': []}
+{'main': ['Diễn tập', 'bảo vệ', 'biển đảo'], 'plus': ['TTMT', 'Huỳnh Chiến Thắng', 'Phó Tổng Tham mưu trưởng Quân đội Nhân dân Việt Nam'], 'minus': []}
+{'main': ['Diễn tập', 'bảo vệ', 'biển đảo'], 'plus': ['PTTMT QĐNDVN', 'PTTMT', 'Huỳnh Chiến Thắng', 'Nguyễn Văn Nghĩa', 'Nguyễn Trọng Bình'], 'minus': []}
+{'main': ['Diễn tập', 'bảo vệ', 'biển đảo'], 'plus': ['Phạm Trường Sơn', 'Nguyễn Huy Cảnh', 'Cục trưởng Cục Tác chiến', 'thăm', 'kiểm tra', 'chỉ đạo'], 'minus': []}
+{'main': ['Diễn tập', 'bảo vệ', 'biển đảo'], 'plus': ['động viên', 'Hoàng Minh Sơn', 'Nguyễn Quốc Duẩn', 'Phạm Ngọc Vũ', 'Nguyễn Văn Thuỷ'], 'minus': []}
+{'main': ['Diễn tập', 'bảo vệ', 'biển đảo'], 'plus': ['Hoàng Ngọc Thanh', 'Nguyễn Văn Hiền', 'Trần Ngọc Quyến', 'Vũ Hồng Sơn', 'Bùi Thiên Thau'], 'minus': []}
+{'main': ['Diễn tập', 'bảo vệ', 'biển đảo'], 'plus': ['Phạm Văn Tính', 'Phạm Văn Hoạt', 'Phạm Tuấn Anh', 'Bùi Đức Hiền', 'Bùi Tố Việt'], 'minus': []}
+{'main': ['Diễn tập', 'bảo vệ', 'biển đảo'], 'plus': ['Thái Đại Ngọc', 'Trịnh Đình Thạch', 'Lê Ngọc Hải', 'Lương Đình Chung', 'Hứa Văn Tưởng'], 'minus': []}
+{'main': ['Diễn tập', 'bảo vệ', 'biển đảo'], 'plus': ['Cao Phi Hùng', 'Nguyễn Quốc Hương', 'Lương Đình Chung', 'Trần Thanh Nghiêm'], 'minus': []}
+{'main': ['Diễn tập', 'bảo vệ', 'biển đảo'], 'plus': ['Nguyễn An Phong', 'Phạm Hoài Nam', 'Nguyễn Văn Bách', 'Phạm Như Xuân', 'Phan Tuấn Hùng'], 'minus': []}
+{'main': ['Diễn tập', 'bảo vệ', 'biển đảo'], 'plus': ['Hoàng Hồng Hà', 'Nguyễn Đình Hùng', 'Đỗ Văn Yên', 'Lê Thái Công', 'Nguyễn Anh Tuấn'], 'minus': []}
+{'main': ['Diễn tập', 'bảo vệ', 'biển đảo'], 'plus': ['Phạm Anh Tuấn', 'Bùi Xuân Bình', 'Trần Văn Vương', 'Ngyễn Xuân Quân', 'Hàn Anh Truyền'], 'minus': []}
+{'main': ['Diễn tập', 'bảo vệ', 'biển đảo'], 'plus': ['Bùi Thiên Thau', 'Hoàng Hữu Chiến', 'Nguyễn Đức Mạnh', 'Lê Văn Phúc', 'Nguyễn Văn Thiện'], 'minus': []}
+{'main': ['Diễn tập', 'bảo vệ', 'biển đảo'], 'plus': ['Nguyễn Hoài Phương', 'Phùng Quốc Tuấn', 'Lê Quang Đạo', 'Bùi Quốc Oai', 'Lê Đình Cường'], 'minus': []}
+{'main': ['Diễn tập', 'bảo vệ', 'biển đảo'], 'plus': ['Vũ Trung Kiên', 'Đàm Xuân Tuấn', 'Trần Văn Xuân', 'Vũ Hữu Hanh', 'Nguyễn Minh Thắng'], 'minus': []}
+{'main': ['Diễn tập', 'bảo vệ', 'biển đảo'], 'plus': ['Nguyễn Tiền Giang', 'Nguyễn Tùng Hưng', 'Vũ Quốc Tiến', 'Phạm Quốc Hóa', 'Nguyễn Long Biên'], 'minus': []}
+{'main': ['Diễn tập', 'bảo vệ', 'biển đảo'], 'plus': ['Trần Hoài Sơn', 'Trần Khôi Nguyên', 'Lê Quang Hiển', 'Trần Trung Hoà', 'Đinh Ngọc Tường'], 'minus': []}
+{'main': ['Diễn tập', 'bảo vệ', 'biển đảo'], 'plus': ['Nguyễn Hồng Giang', 'Hà Huy Khánh', 'Khổng Mạnh Hưng', 'Hà Văn Cử', 'Trịnh Thành Đồng'], 'minus': []}
+{'main': ['Diễn tập', 'bảo vệ', 'biển đảo'], 'plus': ['Nguyễn Đình Hiền', 'Phạm Xuân Hưng', 'Phan Văn Giang', 'Trịnh Văn Quyết', 'Lê Quang Minh'], 'minus': []}
+{'main': ['Diễn tập', 'bảo vệ', 'biển đảo'], 'plus': ['Võ Minh Lương', 'Hoàng Xuân Chiến', 'Lê Huy Vịnh', 'Vũ Hải Sản', 'Phạm Hoài Nam'], 'minus': []}
+{'main': ['Diễn tập', 'bảo vệ', 'biển đảo'], 'plus': ['Phạm Ngọc Hùng', 'Trần Công Chính', 'Trần Duy Giang', 'Đỗ Văn Thiện', 'Trần Minh Đức'], 'minus': []}
+{'main': ['Diễn tập', 'bảo vệ', 'biển đảo'], 'plus': ['Trần Duy Hưng', 'Hồ Quang Tuấn', 'Nguyễn Mạnh Hùng', 'Khổng Văn Minh', 'Nguyễn Mạnh Thắng'], 'minus': []}
+{'main': ['Diễn tập', 'bảo vệ', 'biển đảo'], 'plus': ['Trần Ngọc Anh', 'Ngô Thị Lệ', 'Nguyễn Văn Đức', 'Đỗ Thanh Phong', 'Nguyễn Xuân Thủy'], 'minus': []}
+{'main': ['Diễn tập', 'bảo vệ', 'biển đảo'], 'plus': ['Lê Văn Đãng', 'Trần Văn Xô', 'Lưu Quang Vụ', 'Phạm Văn Hoạt', 'Phạm Xuân Diệu', 'Thái Văn Minh'], 'minus': []}
+{'main': ['Diễn tập', 'bảo vệ', 'biển đảo'], 'plus': ['Trần Đăng Thành', 'Bùi Hồng Quang', 'Tạ Quang Thảo', 'Vũ Việt Hùng', 'tư lệnh', 'phó tư lệnh'], 'minus': []}
+{'main': ['Diễn tập', 'bảo vệ', 'biển đảo'], 'plus': ['cục trưởng', 'cục phó', 'chính ủy'], 'minus': []}
+{'main': ['Diễn tập', 'không quân'], 'plus': ['Nguyễn Tân Cương', 'Tổng Tham mưu trưởng Quân đội Nhân dân Việt Nam', 'TTMT QĐNDVN', 'TTMT'], 'minus': []}
+{'main': ['Diễn tập', 'không quân'], 'plus': ['Huỳnh Chiến Thắng', 'Phó Tổng Tham mưu trưởng Quân đội Nhân dân Việt Nam', 'PTTMT QĐNDVN'], 'minus': []}
+{'main': ['Diễn tập', 'không quân'], 'plus': ['PTTMT', 'Huỳnh Chiến Thắng', 'Nguyễn Văn Nghĩa', 'Nguyễn Trọng Bình', 'Phạm Trường Sơn'], 'minus': []}
+{'main': ['Diễn tập', 'không quân'], 'plus': ['Nguyễn Huy Cảnh', 'Cục trưởng Cục Tác chiến', 'thăm', 'kiểm tra', 'chỉ đạo', 'động viên'], 'minus': []}
+{'main': ['Diễn tập', 'không quân'], 'plus': ['Hoàng Minh Sơn', 'Nguyễn Quốc Duẩn', 'Phạm Ngọc Vũ', 'Nguyễn Văn Thuỷ', 'Hoàng Ngọc Thanh'], 'minus': []}
+{'main': ['Diễn tập', 'không quân'], 'plus': ['Nguyễn Văn Hiền', 'Trần Ngọc Quyến', 'Vũ Hồng Sơn', 'Bùi Thiên Thau', 'Phạm Văn Tính'], 'minus': []}
+{'main': ['Diễn tập', 'không quân'], 'plus': ['Phạm Văn Hoạt', 'Phạm Tuấn Anh', 'Bùi Đức Hiền', 'Bùi Tố Việt', 'Thái Đại Ngọc', 'Trịnh Đình Thạch'], 'minus': []}
+{'main': ['Diễn tập', 'không quân'], 'plus': ['Lê Ngọc Hải', 'Lương Đình Chung', 'Hứa Văn Tưởng', 'Cao Phi Hùng', 'Nguyễn Quốc Hương'], 'minus': []}
+{'main': ['Diễn tập', 'không quân'], 'plus': ['Lương Đình Chung', 'Trần Thanh Nghiêm', 'Nguyễn An Phong', 'Phạm Hoài Nam', 'Nguyễn Văn Bách'], 'minus': []}
+{'main': ['Diễn tập', 'không quân'], 'plus': ['Phạm Như Xuân', 'Phan Tuấn Hùng', 'Hoàng Hồng Hà', 'Nguyễn Đình Hùng', 'Đỗ Văn Yên', 'Lê Thái Công'], 'minus': []}
+{'main': ['Diễn tập', 'không quân'], 'plus': ['Nguyễn Anh Tuấn', 'Phạm Anh Tuấn', 'Bùi Xuân Bình', 'Trần Văn Vương', 'Ngyễn Xuân Quân'], 'minus': []}
+{'main': ['Diễn tập', 'không quân'], 'plus': ['Hàn Anh Truyền', 'Bùi Thiên Thau', 'Hoàng Hữu Chiến', 'Nguyễn Đức Mạnh', 'Lê Văn Phúc'], 'minus': []}
+{'main': ['Diễn tập', 'không quân'], 'plus': ['Nguyễn Văn Thiện', 'Nguyễn Hoài Phương', 'Phùng Quốc Tuấn', 'Lê Quang Đạo', 'Bùi Quốc Oai'], 'minus': []}
+{'main': ['Diễn tập', 'không quân'], 'plus': ['Lê Đình Cường', 'Vũ Trung Kiên', 'Đàm Xuân Tuấn', 'Trần Văn Xuân', 'Vũ Hữu Hanh', 'Nguyễn Minh Thắng'], 'minus': []}
+{'main': ['Diễn tập', 'không quân'], 'plus': ['Nguyễn Tiền Giang', 'Nguyễn Tùng Hưng', 'Vũ Quốc Tiến', 'Phạm Quốc Hóa', 'Nguyễn Long Biên'], 'minus': []}
+{'main': ['Diễn tập', 'không quân'], 'plus': ['Trần Hoài Sơn', 'Trần Khôi Nguyên', 'Lê Quang Hiển', 'Trần Trung Hoà', 'Đinh Ngọc Tường'], 'minus': []}
+{'main': ['Diễn tập', 'không quân'], 'plus': ['Nguyễn Hồng Giang', 'Hà Huy Khánh', 'Khổng Mạnh Hưng', 'Hà Văn Cử', 'Trịnh Thành Đồng'], 'minus': []}
+{'main': ['Diễn tập', 'không quân'], 'plus': ['Nguyễn Đình Hiền', 'Phạm Xuân Hưng', 'Phan Văn Giang', 'Trịnh Văn Quyết', 'Lê Quang Minh'], 'minus': []}
+{'main': ['Diễn tập', 'không quân'], 'plus': ['Võ Minh Lương', 'Hoàng Xuân Chiến', 'Lê Huy Vịnh', 'Vũ Hải Sản', 'Phạm Hoài Nam', 'Phạm Ngọc Hùng'], 'minus': []}
+{'main': ['Diễn tập', 'không quân'], 'plus': ['Trần Công Chính', 'Trần Duy Giang', 'Đỗ Văn Thiện', 'Trần Minh Đức', 'Trần Duy Hưng', 'Hồ Quang Tuấn'], 'minus': []}
+{'main': ['Diễn tập', 'không quân'], 'plus': ['Nguyễn Mạnh Hùng', 'Khổng Văn Minh', 'Nguyễn Mạnh Thắng', 'Trần Ngọc Anh', 'Ngô Thị Lệ'], 'minus': []}
+{'main': ['Diễn tập', 'không quân'], 'plus': ['Nguyễn Văn Đức', 'Đỗ Thanh Phong', 'Nguyễn Xuân Thủy', 'Lê Văn Đãng', 'Trần Văn Xô', 'Lưu Quang Vụ'], 'minus': []}
+{'main': ['Diễn tập', 'không quân'], 'plus': ['Phạm Văn Hoạt', 'Phạm Xuân Diệu', 'Thái Văn Minh', 'Trần Đăng Thành', 'Bùi Hồng Quang'], 'minus': []}
+{'main': ['Diễn tập', 'không quân'], 'plus': ['Tạ Quang Thảo', 'Vũ Việt Hùng', 'tư lệnh', 'phó tư lệnh', 'cục trưởng', 'cục phó', 'chính ủy'], 'minus': []}
+{'main': ['Diễn tập', 'hải quân'], 'plus': ['Nguyễn Tân Cương', 'Tổng Tham mưu trưởng Quân đội Nhân dân Việt Nam', 'TTMT QĐNDVN', 'TTMT'], 'minus': []}
+{'main': ['Diễn tập', 'hải quân'], 'plus': ['Huỳnh Chiến Thắng', 'Phó Tổng Tham mưu trưởng Quân đội Nhân dân Việt Nam', 'PTTMT QĐNDVN'], 'minus': []}
+{'main': ['Diễn tập', 'hải quân'], 'plus': ['PTTMT', 'Huỳnh Chiến Thắng', 'Nguyễn Văn Nghĩa', 'Nguyễn Trọng Bình', 'Phạm Trường Sơn'], 'minus': []}
+{'main': ['Diễn tập', 'hải quân'], 'plus': ['Nguyễn Huy Cảnh', 'Cục trưởng Cục Tác chiến', 'thăm', 'kiểm tra', 'chỉ đạo', 'động viên', 'Hoàng Minh Sơn'], 'minus': []}
+{'main': ['Diễn tập', 'hải quân'], 'plus': ['Nguyễn Quốc Duẩn', 'Phạm Ngọc Vũ', 'Nguyễn Văn Thuỷ', 'Hoàng Ngọc Thanh', 'Nguyễn Văn Hiền'], 'minus': []}
+{'main': ['Diễn tập', 'hải quân'], 'plus': ['Trần Ngọc Quyến', 'Vũ Hồng Sơn', 'Bùi Thiên Thau', 'Phạm Văn Tính', 'Phạm Văn Hoạt', 'Phạm Tuấn Anh'], 'minus': []}
+{'main': ['Diễn tập', 'hải quân'], 'plus': ['Bùi Đức Hiền', 'Bùi Tố Việt', 'Thái Đại Ngọc', 'Trịnh Đình Thạch', 'Lê Ngọc Hải', 'Lương Đình Chung'], 'minus': []}
+{'main': ['Diễn tập', 'hải quân'], 'plus': ['Hứa Văn Tưởng', 'Cao Phi Hùng', 'Nguyễn Quốc Hương', 'Lương Đình Chung', 'Trần Thanh Nghiêm'], 'minus': []}
+{'main': ['Diễn tập', 'hải quân'], 'plus': ['Nguyễn An Phong', 'Phạm Hoài Nam', 'Nguyễn Văn Bách', 'Phạm Như Xuân', 'Phan Tuấn Hùng'], 'minus': []}
+{'main': ['Diễn tập', 'hải quân'], 'plus': ['Hoàng Hồng Hà', 'Nguyễn Đình Hùng', 'Đỗ Văn Yên', 'Lê Thái Công', 'Nguyễn Anh Tuấn', 'Phạm Anh Tuấn'], 'minus': []}
+{'main': ['Diễn tập', 'hải quân'], 'plus': ['Bùi Xuân Bình', 'Trần Văn Vương', 'Ngyễn Xuân Quân', 'Hàn Anh Truyền', 'Bùi Thiên Thau'], 'minus': []}
+{'main': ['Diễn tập', 'hải quân'], 'plus': ['Hoàng Hữu Chiến', 'Nguyễn Đức Mạnh', 'Lê Văn Phúc', 'Nguyễn Văn Thiện', 'Nguyễn Hoài Phương'], 'minus': []}
+{'main': ['Diễn tập', 'hải quân'], 'plus': ['Phùng Quốc Tuấn', 'Lê Quang Đạo', 'Bùi Quốc Oai', 'Lê Đình Cường', 'Vũ Trung Kiên', 'Đàm Xuân Tuấn'], 'minus': []}
+{'main': ['Diễn tập', 'hải quân'], 'plus': ['Trần Văn Xuân', 'Vũ Hữu Hanh', 'Nguyễn Minh Thắng', 'Nguyễn Tiền Giang', 'Nguyễn Tùng Hưng'], 'minus': []}
+{'main': ['Diễn tập', 'hải quân'], 'plus': ['Vũ Quốc Tiến', 'Phạm Quốc Hóa', 'Nguyễn Long Biên', 'Trần Hoài Sơn', 'Trần Khôi Nguyên'], 'minus': []}
+{'main': ['Diễn tập', 'hải quân'], 'plus': ['Lê Quang Hiển', 'Trần Trung Hoà', 'Đinh Ngọc Tường', 'Nguyễn Hồng Giang', 'Hà Huy Khánh'], 'minus': []}
+{'main': ['Diễn tập', 'hải quân'], 'plus': ['Khổng Mạnh Hưng', 'Hà Văn Cử', 'Trịnh Thành Đồng', 'Nguyễn Đình Hiền', 'Phạm Xuân Hưng'], 'minus': []}
+{'main': ['Diễn tập', 'hải quân'], 'plus': ['Phan Văn Giang', 'Trịnh Văn Quyết', 'Lê Quang Minh', 'Võ Minh Lương', 'Hoàng Xuân Chiến', 'Lê Huy Vịnh'], 'minus': []}
+{'main': ['Diễn tập', 'hải quân'], 'plus': ['Vũ Hải Sản', 'Phạm Hoài Nam', 'Phạm Ngọc Hùng', 'Trần Công Chính', 'Trần Duy Giang', 'Đỗ Văn Thiện'], 'minus': []}
+{'main': ['Diễn tập', 'hải quân'], 'plus': ['Trần Minh Đức', 'Trần Duy Hưng', 'Hồ Quang Tuấn', 'Nguyễn Mạnh Hùng', 'Khổng Văn Minh'], 'minus': []}
+{'main': ['Diễn tập', 'hải quân'], 'plus': ['Nguyễn Mạnh Thắng', 'Trần Ngọc Anh', 'Ngô Thị Lệ', 'Nguyễn Văn Đức', 'Đỗ Thanh Phong'], 'minus': []}
+{'main': ['Diễn tập', 'hải quân'], 'plus': ['Nguyễn Xuân Thủy', 'Lê Văn Đãng', 'Trần Văn Xô', 'Lưu Quang Vụ', 'Phạm Văn Hoạt', 'Phạm Xuân Diệu'], 'minus': []}
+{'main': ['Diễn tập', 'hải quân'], 'plus': ['Thái Văn Minh', 'Trần Đăng Thành', 'Bùi Hồng Quang', 'Tạ Quang Thảo', 'Vũ Việt Hùng', 'tư lệnh'], 'minus': []}
+{'main': ['Diễn tập', 'hải quân'], 'plus': ['phó tư lệnh', 'cục trưởng', 'cục phó', 'chính ủy'], 'minus': []}
